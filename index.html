@@ -219,7 +219,22 @@ h1,h2,h3,p{margin:0}p{text-wrap:balance}.nb{white-space:nowrap}
 <section class="pin" id="liyab"><div class="stage"><div id="lw"><video id="lv" src="a/liyab.mp4" poster="a/liyab.webp" muted loop playsinline preload="none"></video></div><h3 class="big ttl" id="lyt" data-t=".56">LIYAB</h3><div id="lyb"><p>Two warriors, two blades, and a duel that turns into love.</p><a class="btn" href="https://www.youtube.com/watch?v=5coBjKW7fjI">Watch the music video</a></div></div></section>
 <section class="room" style="--g:#000;--t:#fff"><div class="wrap"><div class="top"><h3 class="big">Play it loud.</h3><a class="btn" href="https://open.spotify.com/artist/3BEJBa8kVuwZogbfd6y8jU">Listen on Spotify</a></div><ul class="tracks" id="tr"></ul></div></section>
 
-<section class="pin" id="games"><div class="stage"><h2 class="big ttl" id="gmt" data-t=".9">The Stillness<span id="beta">Open beta</span></h2><video id="scr" class="lay" src="a/game.mp4" poster="a/game.webp" muted loop playsinline preload="none"></video><div id="gbox"><p>Pick a Stickroid and survive 18 floors. Free, right in your browser.</p><p class="bt">This is an open beta. The game is still being made, so you may find bugs, and things can change.</p><a class="btn" href="https://stickroids.github.io/game/">Play now</a></div></div></section>
+<section class="pin" id="games"><div class="stage"><h2 class="big ttl" id="gmt" data-t=".9">The Stillness<span id="beta">Beta test ongoing</span></h2><video id="scr" class="lay" src="a/game.mp4" poster="a/game.webp" muted loop playsinline preload="none"></video><div id="gbox"><p>Coming to Google Play. I need Android testers.</p><p class="bt">The game is closed to the public while the beta test is running.</p><a class="btn" href="#betatest">Join the beta test</a></div></div></section>
+<style>
+#betatest .bw{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,84px);align-items:center}
+#betatest .im{width:100%;height:auto;clip-path:polygon(9% 0,100% 0,91% 100%,0 100%)}
+#betatest .lv{display:inline-flex;align-items:center;gap:9px;background:#E0283C;color:#fff;font-weight:750;font-size:16px;line-height:1;padding:10px 20px 11px;clip-path:polygon(9px 0,100% 0,calc(100% - 9px) 100%,0 100%)}
+#betatest .lv::before{content:"";width:9px;height:9px;border-radius:50%;background:#fff;animation:lvb 1.2s steps(2,jump-none) infinite}@keyframes lvb{to{opacity:.25}}
+#betatest h3{font-size:clamp(38px,4.6vw,84px);margin:18px 0 16px}
+#betatest p{font-size:clamp(17px,1.35vw,21px);max-width:32em}
+#betatest ol{list-style:none;counter-reset:n;margin:22px 0 26px;padding:0;border-top:2px solid rgba(255,255,255,.35)}
+#betatest li{counter-increment:n;display:flex;gap:18px;align-items:baseline;padding:13px 2px;border-bottom:2px solid rgba(255,255,255,.35);max-width:40em}
+#betatest li::before{content:counter(n);font-style:italic;font-weight:850;font-stretch:125%;font-size:26px;line-height:1;flex:none;width:.9em}
+#betatest .fbl{margin-top:16px}#betatest .fbl a{font-weight:700;display:inline-block;padding:8px 0}
+#betatest small{display:block;margin-top:16px;font-size:15px;opacity:.85}
+@media(max-width:860px){#betatest .bw{grid-template-columns:1fr}}
+</style>
+<section class="room" id="betatest" style="--g:#000;--t:#fff" aria-labelledby="bth3"><div class="wrap bw"><img class="im" src="a/beta.webp" width="1024" height="500" loading="lazy" alt="Stickroids: The Stillness, the six Stickroids with their Personas on"><div><span class="lv">Beta test ongoing</span><h3 class="big" id="bth3">I need Android testers.</h3><p>My game is coming to Google Play. Help me test it for <b>14 days straight</b>. It is free, with no ads.</p><ol><li>Message me on Facebook with the Gmail you use on your Android phone.</li><li>I will send you the test link when your spot is ready.</li><li>Keep the game installed for 14 days straight, play it, and tell me what you think.</li></ol><a class="btn" href="https://m.me/gzzstudios">Message me on Facebook</a><p class="fbl">Or open my page: <a href="https://www.facebook.com/gzzstudios">facebook.com/gzzstudios</a></p><small>Please send your email in a private message, not in the comments.</small></div></div></section>
 
 <style>
 #tools .top{align-items:end;margin-bottom:clamp(40px,7vh,84px)}#tools .top p{max-width:25em;font-size:clamp(17px,1.4vw,22px);line-height:1.45;font-weight:500}
@@ -403,7 +418,7 @@ const LY=[[['Same',11.10,1],['time.',11.50,1.15]],[['Same',13.75,1],['place.',14
 [['Not',100.95,.85],['fast.',101.45,1.3],['Not',102.0,.85],['loud.',102.44,1.3]],
 [['Every',105.85,1.2],['day.',106.29,1.5]],
 [['Tomorrow.',116.6,1.35]]];
-document.fonts.load('40px Michroma','A');const ly=$('#ly'),toolS=$('#tools');let lyN=[],lyKey='';
+document.fonts.load('40px Michroma','A');const ly=$('#ly'),quiet=[$('#tools'),$('#betatest')];let lyN=[],lyKey='';
 LY.forEach((l,i)=>{const e=l[l.length-1][1],nx=LY[i+1]?LY[i+1][0][1]:LOOP;l.end=Math.min(e+1.5,nx+.1);l.at=l[0][1]-.12});
 function lyLay(l){ly.textContent='';const n=l.length,hw=innerWidth,hh=innerHeight,ph=hw<=760||hw/hh<.85,top=ph?hh*.12:Math.min(110,hh*.16),bot=hh*(ph?.9:.95),done=[],ob=$$('.ttl,#sthead,.hero .nm b,.hero p,.say,#cue,#lyb,#gbox,.room h3,.room .btn').concat(wd.filter(e=>e.style.opacity>.05)).map(e=>e.getBoundingClientRect()).filter(q=>q.width&&q.bottom>0&&q.top<hh); /* keep clear of the titles */
  lyN=l.map(([w,t,z],i)=>{const b=document.createElement('b');b.textContent=w;let f=(ph?Math.min(hw*.09,hh*.062):Math.min(hw*.049,hh*.107))*z*(n==1?1.25:1);b.style.fontSize=f+'px';ly.append(b);
@@ -415,7 +430,7 @@ function lyLay(l){ly.textContent='';const n=l.length,hw=innerWidth,hh=innerHeigh
    const pv=done[done.length-1],sc=o*10+c*3-(pv?Math.min(hh*.3,Math.abs(Y-pv[1]))*4:0);if(sc<bs){bs=sc;best=[X,Y,bw,bh]}}
   done.push(best);return{b,t,x:best[0],y:best[1],r:(Math.random()-.5)*7}})}
 function drawLy(pale){const on=want&&ac&&ac.state=='running'&&songT0!=null,v=on?ac.currentTime-(ac.outputLatency||ac.baseLatency||0)-songT0:-1,t=v<0?-1:v%LOOP;let i=-1;if(t>=0)for(let k=0;k<LY.length;k++)if(t>=LY[k].at&&t<LY[k].end+.6)i=k;
- if(y+Hh*.6>toolS.offsetTop&&y+Hh*.3<toolS.offsetTop+toolS.offsetHeight)i=-1; /* never over the affiliate links */
+ if(quiet.some(e=>y+Hh*.6>e.offsetTop&&y+Hh*.3<e.offsetTop+e.offsetHeight))i=-1; /* never over the affiliate links or the beta steps */
  const key=i<0?'':i+'/'+Math.floor(v/LOOP)+'/'+innerWidth;if(key!=lyKey){lyKey=key;ly.style.visibility=i<0?'hidden':'visible';if(i<0){ly.textContent='';lyN=[]}else lyLay(LY[i])}
  if(i<0)return;ly.classList.toggle('lt',pale);const E=LY[i].end;
  lyN.forEach((o,k)=>{const a=cl((t-o.t+.07)/.26),q=cl((t-E+.35-(lyN.length-1-k)*.03)/.5),e=out(a),g=cl((t-o.t)/3.2);
@@ -434,7 +449,7 @@ document.addEventListener('visibilitychange',()=>{if(!ac)return;if(document.hidd
 $$('.cd').forEach(b=>b.addEventListener('click',async()=>{const t=b.textContent;try{await navigator.clipboard.writeText(b.dataset.code);b.textContent='Code copied'}catch(_){b.textContent='Code: '+b.dataset.code}setTimeout(()=>b.textContent=t,2200)}));
 /* phone menu */
 const menu=$('#menu');$('#mb').addEventListener('click',()=>menu.showModal());$('#mx').addEventListener('click',()=>menu.close());$$('nav a',menu).forEach(a=>a.addEventListener('click',()=>menu.close()));
-const links=$$('a[href^="#"]');links.forEach(a=>a.addEventListener('click',e=>{const s=$(a.getAttribute('href'));if(!s)return;e.preventDefault();const to=s.offsetTop+(s.id=='top'?0:s.id=='stickroids'?2:s.id=='tools'?0:Hh*.12);scrollTo({top:to,behavior:'instant'});y=to}));
+const links=$$('a[href^="#"]');links.forEach(a=>a.addEventListener('click',e=>{const s=$(a.getAttribute('href'));if(!s)return;e.preventDefault();const to=s.offsetTop+(s.id=='top'?0:s.id=='stickroids'?2:s.id=='tools'||s.id=='betatest'?0:Hh*.12);scrollTo({top:to,behavior:'instant'});y=to}));
 let rw=0;addEventListener('resize',()=>{if(innerWidth!=rw||!mob){rw=innerWidth;size()}});
 document.fonts.ready.then(size);addEventListener('load',size);size();requestAnimationFrame(frame);
 window.__jump=v=>{scrollTo(0,v);y=v};window.__hold=v=>{holding=v};window.__secs=()=>secs;
