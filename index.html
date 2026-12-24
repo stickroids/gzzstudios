@@ -90,19 +90,19 @@ h1,h2,h3,p{margin:0}p{text-wrap:balance}.nb{white-space:nowrap}
 #cue::after{content:"";display:block;width:2px;height:34px;margin:12px auto 0;background:#fff;transform:skewX(-15.5deg);transform-origin:0 0;animation:drop 1.6s infinite cubic-bezier(.6,0,.2,1)}
 @media(max-height:500px) and (min-aspect-ratio:17/20){#cue{bottom:calc(16px + var(--tb))}#cue::after{display:none}}
 @keyframes drop{0%{clip-path:inset(0 0 100% 0)}50%{clip-path:inset(0)}100%{clip-path:inset(100% 0 0 0)}}
-#words{position:absolute;inset:0;font-size:min(13.6vw,23vh)}
+#words{--rh:calc((100vh - 116px)/4);position:absolute;inset:0;font-size:min(13.6vw,calc(var(--rh)*1.02))}
 #words span{position:absolute;white-space:nowrap;will-change:transform,opacity}
-#words span:nth-child(1){right:4vw;top:19%}#words span:nth-child(2){left:4vw;top:41%}#words span:nth-child(3){right:4vw;top:63%}
+#words span:nth-child(1){left:6vw;top:92px}#words span:nth-child(2){right:6vw;top:calc(92px + var(--rh))}#words span:nth-child(3){left:6vw;top:calc(92px + var(--rh)*2)}#words span:nth-child(4){right:6vw;top:calc(92px + var(--rh)*3)}
 #shards{position:absolute;inset:0}
 .sh{position:absolute;inset:0;color:#fff;text-decoration:none;overflow:hidden;will-change:clip-path,transform}
 .sh img{position:absolute;will-change:transform}
 .sh span{position:absolute;font-size:clamp(17px,1.75vw,30px);white-space:nowrap;letter-spacing:-.02em}
-@media(max-width:760px),(max-aspect-ratio:17/20){#words{font-size:13.2vw}#words span:nth-child(1){right:auto;left:5vw;top:24%}#words span:nth-child(2){left:5vw;top:40%}#words span:nth-child(3){right:auto;left:5vw;top:56%}.sh span{font-size:27px}}
+@media(max-width:760px),(max-aspect-ratio:17/20){#words{font-size:min(17vw,11vh)}#words span:nth-child(n){right:auto;left:6vw}#words span:nth-child(1){top:20%}#words span:nth-child(2){top:34%}#words span:nth-child(3){top:48%}#words span:nth-child(4){top:62%}.sh span{font-size:27px}}
 </style>
 <main>
 <section class="pin" id="top"><div class="stage">
 <video id="reel" src="a/reel.mp4" poster="a/reel.webp" muted loop playsinline autoplay preload="auto"></video>
-<h1 id="words" class="big" aria-label="Films. Series. Music and games."><span>Films</span><span>Series</span><span>Music, games</span></h1>
+<h1 id="words" class="big" aria-label="Series. Films. Music. Games."><span>Series</span><span>Films</span><span>Music</span><span>Games</span></h1>
 <div id="shards"></div>
 <canvas id="win"></canvas>
 <div id="cue"><b>AI entertainment.</b> <b>One studio, many worlds.</b></div>
@@ -367,7 +367,7 @@ const wd=$$('#words span'),nav=$$('#bar nav a'),reel=$('#reel');
 const vis=(v,on)=>{if(on&&v.paused&&!calm)v.play().catch(()=>{});else if(!on&&!v.paused)v.pause()};
 function frame(t){requestAnimationFrame(frame);const dt=Math.min(.05,(t-last)/1000||.016);last=t;const Y=scrollY;const k=calm?1:1-Math.pow(.0009,dt);y=Math.abs(Y-y)<.3?Y:lerp(y,Y,k);mx=lerp(mx,calm?0:tx,.07);my=lerp(my,calm?0:ty,.07);
  $('#prog').style.transform=`scaleX(${y/(document.documentElement.scrollHeight-innerHeight)})`;
- if(near('top')){const p=P('top');drawWin(p);$('#cue').style.opacity=1-mp(p,.01,.05);wd.forEach((s,i)=>{const a=out(mp(p,.36+i*.05,.48+i*.05)),b=mp(p,.66,.74);s.style.opacity=a*(1-b);set(s,(i%2?-1:1)*(1-a)*W*.35+(i%2?1:-1)*b*W*.1,0)});drawShards(p);$('#shards').style.pointerEvents=p>.88?'auto':'none'}vis(reel,near('top')&&P('top')<.95);
+ if(near('top')){const p=P('top');drawWin(p);$('#cue').style.opacity=1-mp(p,.01,.05);wd.forEach((s,i)=>{const a=out(mp(p,.36+i*.05,.48+i*.05)),b=mp(p,.66,.74);s.style.opacity=a*(1-b);set(s,(i%2?1:-1)*(1-a)*W*.35+(i%2?-1:1)*b*W*.1,0)});drawShards(p);$('#shards').style.pointerEvents=p>.88?'auto':'none'}vis(reel,near('top')&&P('top')<.95);
  if(near('stickroids'))drawHeroes(P('stickroids'));if(near('persona')){loadOn();drawOn(dt)}else if(pw){pw=0;vaiT=0}
  if(near('alingrosing'))drawAR(P('alingrosing'));if(near('gzzflix'))drawGF(P('gzzflix'));if(near('iceeyxxx'))drawIC(P('iceeyxxx'));if(near('liyab'))drawLY(P('liyab'));vis(lv,near('liyab'));if(near('games'))drawGM(P('games'));vis(scr,near('games'));
  let cur='';for(const a of nav){const e=$(a.getAttribute('href'));if(e.offsetTop<=y+Hh*.4)cur=a}nav.forEach(a=>a.classList.toggle('on',a==cur));const c=ink();const bg=barBg();drawLy(!/^#f/i.test(c));if(bg!=lastBg)bar.style.background=lastBg=bg;const q=y+36,ph=secs.some(s=>q>=s.top&&q<s.top+s.len+Hh&&/top|persona|iceeyxxx|liyab/.test(s.id))&&bg=='transparent';if(ph!=lastPh){lastPh=ph;bar.classList.toggle('ph',ph)}if(c!=lastInk){lastInk=c;$('#bar').style.color=$('#prog').style.color=c;const n=parseInt(c.length<5?c.slice(1).replace(/./g,'$&$&'):c.slice(1),16),lum=.299*(n>>16)+.587*(n>>8&255)+.114*(n&255);bar.style.setProperty('--ink',c);bar.style.setProperty('--inv',lum>120?'#000':'#fff');bar.style.setProperty('--glow',lum>120?c:'rgba(255,255,255,.9)')}}
@@ -405,7 +405,7 @@ const LY=[[['Same',11.10,1],['time.',11.50,1.15]],[['Same',13.75,1],['place.',14
 [['Tomorrow.',116.6,1.35]]];
 document.fonts.load('40px Michroma','A');const ly=$('#ly'),toolS=$('#tools');let lyN=[],lyKey='';
 LY.forEach((l,i)=>{const e=l[l.length-1][1],nx=LY[i+1]?LY[i+1][0][1]:LOOP;l.end=Math.min(e+1.5,nx+.1);l.at=l[0][1]-.12});
-function lyLay(l){ly.textContent='';const n=l.length,hw=innerWidth,hh=innerHeight,ph=hw<=760||hw/hh<.85,top=ph?hh*.12:Math.min(110,hh*.16),bot=hh*(ph?.9:.95),done=[],ob=$$('.ttl,#sthead,.hero .nm b,.hero p,.say,#cue,#lyb,#gbox,.room h3,.room .btn').map(e=>e.getBoundingClientRect()).filter(q=>q.width&&q.bottom>0&&q.top<hh); /* keep clear of the titles */
+function lyLay(l){ly.textContent='';const n=l.length,hw=innerWidth,hh=innerHeight,ph=hw<=760||hw/hh<.85,top=ph?hh*.12:Math.min(110,hh*.16),bot=hh*(ph?.9:.95),done=[],ob=$$('.ttl,#sthead,.hero .nm b,.hero p,.say,#cue,#lyb,#gbox,.room h3,.room .btn').concat(wd.filter(e=>e.style.opacity>.05)).map(e=>e.getBoundingClientRect()).filter(q=>q.width&&q.bottom>0&&q.top<hh); /* keep clear of the titles */
  lyN=l.map(([w,t,z],i)=>{const b=document.createElement('b');b.textContent=w;let f=(ph?Math.min(hw*.09,hh*.062):Math.min(hw*.049,hh*.107))*z*(n==1?1.25:1);b.style.fontSize=f+'px';ly.append(b);
   const mw=hw*(ph?.92:.6);if(b.offsetWidth>mw){f*=mw/b.offsetWidth;b.style.fontSize=f+'px'}
   const bw=b.offsetWidth,bh=b.offsetHeight,u=n>1?i/(n-1):.5;let best=null,bs=1e9;
