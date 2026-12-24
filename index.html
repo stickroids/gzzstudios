@@ -113,12 +113,15 @@ h1,h2,h3,p{margin:0}p{text-wrap:balance}.nb{white-space:nowrap}
 .hero{position:absolute;inset:0;overflow:hidden;will-change:clip-path}
 .hero .nm{left:3.4vw;top:50%;white-space:nowrap}
 .hero .nm b{display:block;font-weight:850;transform:translate(0,-58%)}
-.hero img{bottom:-1px;left:0;height:min(92vh,104vw);width:auto;filter:drop-shadow(0 0 0 transparent)}
+.hero .fig{bottom:-1px;left:0;height:min(92vh,104vw)}
+.hero .mn{display:block;height:100%;width:auto}
+.hero .sl{position:absolute;inset:0;width:100%;height:100%;visibility:hidden;will-change:transform}
+.hero .gh{position:absolute;inset:0;visibility:hidden;will-change:transform;-webkit-mask:var(--m) 0 0/100% 100% no-repeat;mask:var(--m) 0 0/100% 100% no-repeat}
 .hero p{position:absolute;left:clamp(18px,4vw,64px);bottom:clamp(30px,7vh,70px);font-size:clamp(22px,2.6vw,42px);font-style:italic;font-weight:650;line-height:1.1;max-width:8.5em}
 .hero .rt{left:auto;right:clamp(18px,4vw,64px);text-align:right}
 #sthead{position:absolute;z-index:9;left:clamp(18px,4vw,64px);top:14vh;max-width:20em;font-size:clamp(16px,1.25vw,20px);line-height:1.4}
 #sthead h2{font-size:clamp(30px,3.6vw,60px);margin-bottom:12px}
-@media(max-width:760px),(max-aspect-ratio:17/20){.hero img{height:auto;width:min(110vw,60vh);max-height:none}.hero{--nt:max(19.5vh,156px)}.hero .nm{top:var(--nt);left:6vw}.hero p{bottom:auto;top:calc(var(--nt) + 12vh);font-size:23px;max-width:none}.hero .rt{right:auto;left:18px;text-align:left}#sthead{text-wrap:balance;top:74px;right:18px;font-size:15px;line-height:1.3}#sthead h2{font-size:26px;margin-bottom:4px}.hero .nm b{transform:none}}
+@media(max-width:760px),(max-aspect-ratio:17/20){.hero .fig{height:auto;width:min(110vw,60vh)}.hero .mn{height:auto;width:100%}.hero{--nt:max(19.5vh,156px)}.hero .nm{top:var(--nt);left:6vw}.hero p{bottom:auto;top:calc(var(--nt) + 12vh);font-size:23px;max-width:none}.hero .rt{right:auto;left:18px;text-align:left}#sthead{text-wrap:balance;top:74px;right:18px;font-size:15px;line-height:1.3}#sthead h2{font-size:26px;margin-bottom:4px}.hero .nm b{transform:none}}
 @media(max-height:500px) and (min-aspect-ratio:17/20){#sthead{display:none}.hero p{max-width:none;bottom:calc(20px + var(--tb))}}
 </style>
 <section class="pin" id="stickroids"><div class="stage" id="heroes"></div></section>
@@ -300,8 +303,8 @@ $('#tr').innerHTML=[['LIYAB','Music video','5coBjKW7fjI'],['KILIG','3:31','rH2ka
 
 /* six heroes, words from the song "Stick to the grind" */
 const H=[['motivation','Motivation','Gets you started.','#FFF1C2','#1B1300',0],['discipline','Discipline','Keeps you going.','#3E8BFF','#fff',0],['pain','Pain','Makes you stronger.','#E0283C','#fff',0],['hunger','Hunger','Makes you want.','#2BE07A','#04210F',0],['obsession','Obsession','Takes you further.','#2B0E02','#FF8A1F',0],['ego','Ego','Just wants the credit.','#F1E4FF','#6B12C4',0]];
-$('#heroes').innerHTML=H.map(([k,n,l,g,t],i)=>`<div class="hero" style="background:${g};color:${t};z-index:${i+1}"><div class="lay nm big"><b data-fit="${n}">${n}</b></div><img class="lay" src="a/p_${k}.webp" alt="${n}" ${i>1?'loading="lazy"':''}><p>${l}</p></div>`).join('')+`<div id="sthead"><h2 class="big">Stickroids</h2><p>Six fighters. Each one is a voice in your head.</p></div>`;
-const hero=$$('.hero').map(e=>({e,n:$('.nm',e),i:$('img',e),p:$('p',e)}));
+$('#heroes').innerHTML=H.map(([k,n,l,g,t],i)=>`<div class="hero" style="background:${g};color:${t};z-index:${i+1}"><div class="lay nm big"><b data-fit="${n}">${n}</b></div><div class="lay fig"><i class="gh" style="--m:url(a/p_${k}.webp);background:#ff1f4b"></i><i class="gh" style="--m:url(a/p_${k}.webp);background:#12e6ff"></i><img class="mn" src="a/p_${k}.webp" alt="${n}" ${i>1?'loading="lazy"':''}><img class="sl" src="a/p_${k}.webp" alt="" ${i>1?'loading="lazy"':''}></div><p>${l}</p></div>`).join('')+`<div id="sthead"><h2 class="big">Stickroids</h2><p>Six fighters. Each one is a voice in your head.</p></div>`;
+const hero=$$('.hero').map(e=>({e,n:$('.nm',e),i:$('.fig',e),m:$('.mn',e),s:$('.sl',e),g:$$('.gh',e),p:$('p',e)}));
 
 /* five doors */
 const D=[['stickroids','Stickroids','#E0283C','p_pain'],['alingrosing','Aling Rosing','#FFC21A','rosing'],['gzzflix','GZZFlix','#F2487C','booth'],['iceeyxxx','ICEEYXXX','#1450F5','icee'],['games','Games','#0B7A75','p_obsession']];
@@ -343,12 +346,24 @@ function drawShards(p){const t=mp(p,.70,.93);$('#shards').style.visibility=t<=0?
    const cx=L+w/2+k/2,iw=o.i.offsetWidth;o.i.style.left=0;o.i.style.top='auto';o.i.style.bottom=['-2px','-40vh','-2px','-2px','-2px'][i];set(o.i,cx-iw/2-k*.2+mx*-14,(1-a)*0,1+.05*o.h);
    o.s.style.left=(Math.max(L+k+k*-.86+22,22))+'px';o.s.style.bottom='34px'}})}
 
-function drawHeroes(p){const n=H.length,q=cl(p)*(n-.25);
+/* on the beat: a small shake that dies out before the next beat. On the heavy bass hits: a short glitch (colour split and two shifted slices) */
+const CUT=[1,0,1,1,0,1];
+const rnd=(n,k)=>{const v=Math.sin(n*127.1+k*311.7)*43758.5453;return(v-Math.floor(v))*2-1};
+function pulse(o,b){const w=o.i.offsetWidth,on=b&&b.a<.4;let x=0,yy=0,z=1,ro=0,gl=0;
+ if(on){const am=(.35+.65*b.w)*Math.min(1,w/520)*(1-b.a/.4)*Math.exp(-b.a*7),c=Math.cos(b.a*62);x=rnd(b.n,1)*9*am*c;yy=(5+rnd(b.n,2)*4)*am*c;ro=rnd(b.n,3)*.55*am*c;z=1+.016*am;gl=b.w>=.72&&b.a<.17?1:0}
+ o.m.style.transform=on?`translate3d(${x.toFixed(2)}px,${yy.toFixed(2)}px,0) rotate(${ro.toFixed(3)}deg) scale(${z.toFixed(4)})`:'';
+ const st=gl?1+Math.floor(b.a/.057):0,key=st?b.n+'/'+st:'';if(o.k==key)return;o.k=key;const V=st?'visible':'hidden';o.s.style.visibility=V;o.g.forEach(e=>e.style.visibility=V);if(!st)return;
+ const u=Math.max(3,w*.011)*[1,.7,.4][st-1],k=b.n*3+st,dir=rnd(k,4)>0?1:-1;
+ o.g[0].style.transform=`translate3d(${(-u*dir).toFixed(1)}px,${(u*.25).toFixed(1)}px,0)`;o.g[1].style.transform=`translate3d(${(u*dir).toFixed(1)}px,${(-u*.25).toFixed(1)}px,0)`;
+ const y1=8+(rnd(k,5)+1)*22,h1=3+(rnd(k,6)+1)*2.5,y2=y1+h1+6+(rnd(k,7)+1)*12,h2=1.5+(rnd(k,8)+1)*2;
+ o.s.style.clipPath=`polygon(0 ${y1}%,100% ${y1}%,100% ${y1+h1}%,0 ${y1+h1}%,0 ${y2}%,100% ${y2}%,100% ${y2+h2}%,0 ${y2+h2}%)`;o.s.style.transform=`translate3d(${(u*2.1*dir).toFixed(1)}px,0,0)`}
+function drawHeroes(p){const n=H.length,q=cl(p)*(n-.25),bt=beat();
  hero.forEach((o,i)=>{const t=i?io(mp(q,i-.32,i+.12)):1,l=cl((q-i+.2)/1.2);wipe(o.e,t);const gone=q>i+1.3;if(gone&&i<n-1){o.e.style.visibility='hidden';return}if(t<=0)return;
   const iw=o.i.offsetWidth,dir=i%2?-1:1;
   set(o.n,(mx*26)+lerp(.02,-.02,l)*W,my*12);
-  set(o.i,(mob?W/2-iw/2:W-iw+70)+mx*-34+(mob?lerp(.03,-.03,l)*W:lerp(.0,-.02,l)*W),my*-14+lerp(26,0,out(cl(l*2.4)))+(mob?Math.max(0,o.i.offsetHeight-(Hh*.88-Math.max(Hh*.195,156)-40)):0),lerp(1.12,1,out(cl(l*1.6))));
-  o.p.style.opacity=mp(l,.22,.36)});
+  let fx=(mob?W/2-iw/2:W-iw+70)+mx*-34+(mob?lerp(.03,-.03,l)*W:lerp(.0,-.02,l)*W);if(mob&&CUT[i])fx=Math.max(fx,W-iw+10); /* these pictures end in a straight cut: keep it off the screen */
+  set(o.i,fx,my*-14+lerp(26,0,out(cl(l*2.4)))+(mob?Math.max(0,o.i.offsetHeight-(Hh*.88-Math.max(Hh*.195,156)-40)):0),lerp(1.12,1,out(cl(l*1.6))));
+  pulse(o,bt);o.p.style.opacity=mp(l,.22,.36)});
  const hd=$('#sthead');hd.style.opacity=1-mp(q,.45,.7);hd.style.color=H[0][4]}
 
 /* press and hold: plays the ignition frame by frame */
@@ -401,6 +416,11 @@ if(matchMedia('(hover:hover)').matches&&!calm)$$('.card').forEach(c=>{c.addEvent
 const snd=$('#snd'),AC=window.AudioContext||window.webkitAudioContext,LOOP=124.4,store=v=>{try{if(v===undefined)return localStorage.getItem('gzz-sound');localStorage.setItem('gzz-sound',v)}catch(_){return null}};
 let ac,songT0=null,want=store()!='off';
 /* lyrics. Each line: [words], each word [text, second it is sung, size]. They follow the song's own clock, so they stay in time after a pause or a loop */
+/* the song's real beats: hundredths of a second since the beat before, and how hard each one lands (1-9) */
+let bAt=0;const BT='2 43 45 45 44 45 45 46 44 45 45 45 45 44 45 45 45 45 44 45 44 45 44 45 45 44 45 45 44 45 45 44 46 45 45 45 45 44 45 45 44 46 44 45 45 44 45 45 45 45 45 44 45 45 44 46 44 45 45 44 45 45 45 49 40 45 44 45 45 44 45 45 43 46 44 45 45 44 45 45 43 46 45 45 44 44 45 45 45 44 45 45 44 44 45 44 43 47 45 45 44 45 44 45 45 44 44 45 45 44 43 47 43 46 44 46 44 43 46 45 45 44 44 44 45 44 43 46 45 45 44 45 44 45 44 45 44 45 44 45 44 45 43 45 45 45 44 45 43 46 44 43 47 44 45 44 44 45 43 43 46 44 45 44 45 44 45 44 44 45 44 44 45 44 44 45 44 45 44 44 45 44 45 44 45 42 46 44 43 46 44 45 44 43 44 44 44 45 44 43 46 44 44 44 45 42 41 51 42 45 43 44 44 45 44 44 44 45 43 45 44 44 43 44 45 45 43 44 44 44 44 45 44 44 43 45 44 44 42 44 44 45 44 43 44 44 44 44 44 44 44 44 44 43 45 44 42 46 44 44 43 44 45 43 44 43 44 43 44 44 44 44 45 46 41 45 44 44 44 44 44'.split(' ').map(v=>(bAt+=+v)/100),BW='11212222222212332222222223322223874646546646465566464754222222337647564464375644633645436436464365364644633635436447464421111244854948458449475584495855333334559659585686595855865958562232333333222225111114319659585686595866965969663333335698697968975969673233332499799989322211211';
+const songT=()=>want&&ac&&ac.state=='running'&&songT0!=null?ac.currentTime-(ac.outputLatency||ac.baseLatency||0)-songT0:-1;
+/* the beat being played now: a = seconds since it hit, w = strength 0-1, n = its number. null when there is no music */
+function beat(){const v=songT();if(v<0||calm)return null;const t=v%LOOP;let i=BT.length-1;while(i>=0&&BT[i]>t)i--;return i<0?null:{a:t-BT[i],w:BW[i]/9,n:i}}
 const LY=[[['Same',11.10,1],['time.',11.50,1.15]],[['Same',13.75,1],['place.',14.26,1.15]],
 [['I',27.75,.9],['don’t',27.93,1.05],['wait',28.23,1.2],['to',28.47,.7],['feel',28.85,1],['like',29.16,.8],['it.',29.5,.8]],
 [['Feelings',31.28,1],['leave.',31.84,1],['I',32.3,1.1],['stay.',32.67,1.45]],
@@ -432,7 +452,7 @@ function lyLay(l){ly.textContent='';const n=l.length,hw=innerWidth,hh=innerHeigh
    let c=0;for(const q of ob){const ox=Math.min(X+bw,q.right)-Math.max(X,q.left),oy=Math.min(Y+bh,q.bottom)-Math.max(Y,q.top);if(ox>0&&oy>0)c+=ox*oy}
    const pv=done[done.length-1],sc=o*10+c*3-(pv?Math.min(hh*.3,Math.abs(Y-pv[1]))*4:0);if(sc<bs){bs=sc;best=[X,Y,bw,bh]}}
   done.push(best);return{b,t,x:best[0],y:best[1],r:(Math.random()-.5)*7}})}
-function drawLy(pale){const on=want&&ac&&ac.state=='running'&&songT0!=null,v=on?ac.currentTime-(ac.outputLatency||ac.baseLatency||0)-songT0:-1,t=v<0?-1:v%LOOP;let i=-1;if(t>=0)for(let k=0;k<LY.length;k++)if(t>=LY[k].at&&t<LY[k].end+.6)i=k;
+function drawLy(pale){const v=songT(),t=v<0?-1:v%LOOP;let i=-1;if(t>=0)for(let k=0;k<LY.length;k++)if(t>=LY[k].at&&t<LY[k].end+.6)i=k;
  if(quiet.some(e=>y+Hh*.6>e.offsetTop&&y+Hh*.3<e.offsetTop+e.offsetHeight))i=-1; /* never over the affiliate links or the beta steps */
  const key=i<0?'':i+'/'+Math.floor(v/LOOP)+'/'+innerWidth;if(key!=lyKey){lyKey=key;ly.style.visibility=i<0?'hidden':'visible';if(i<0){ly.textContent='';lyN=[]}else lyLay(LY[i])}
  if(i<0)return;ly.classList.toggle('lt',pale);const E=LY[i].end;
