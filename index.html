@@ -534,20 +534,6 @@ $$('.cd').forEach(b=>b.addEventListener('click',async()=>{const t=b.textContent;
 const menu=$('#menu');$('#mb').addEventListener('click',()=>menu.showModal());$('#mx').addEventListener('click',()=>menu.close());$$('nav a',menu).forEach(a=>a.addEventListener('click',()=>menu.close()));
 const links=$$('a[href^="#"]');links.forEach(a=>a.addEventListener('click',e=>{const s=$(a.getAttribute('href'));if(!s)return;e.preventDefault();const to=s.offsetTop+(s.id=='top'?0:s.id=='stickroids'?2:s.id=='tools'||s.id=='betatest'||s.id=='season'?0:Hh*.12);scrollTo({top:to,behavior:'instant'});y=to}));
 let rw=0;addEventListener('resize',()=>{if(innerWidth!=rw||!mob){rw=innerWidth;size()}});
-/* ===== visitor counter. No cookies, no names, no IP addresses saved. Your own visits: open gzzstudios.com/#dontcount once on each device, or #count to undo */
-let hit=()=>{};
-{const LS=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(_){return null}};
- if(location.hash=='#dontcount')LS('gzz-nocount','1');if(location.hash=='#count')LS('gzz-nocount',null);
- if(!LS('gzz-nocount')&&!navigator.webdriver&&/(^|\.)gzzstudios\.com$/.test(location.hostname)){
-  const sid=Math.random().toString(36).slice(2,12),ref=document.referrer,seen={},SEC={stickroids:'Stickroids',season:'Stickroids Season 1',alingrosing:'Aling Rosing',gzzflix:'GZZFlix',iceeyxxx:'ICEEYXXX',liyab:'LIYAB',games:'Games',betatest:'Beta test',tools:'Toolkit',footer:'Footer'};
-  hit=(k,l='',v=0)=>{try{fetch('https://gzz-studios-count.higgsfield.app/hit',{method:'POST',mode:'no-cors',credentials:'omit',keepalive:true,body:JSON.stringify({k,l,v,s:sid,r:ref,w:innerWidth})}).catch(()=>{})}catch(_){}};
-  let up=0,t0=document.visibilityState=='visible'?performance.now():0,begun=false,sent=0;
-  const start=()=>{if(!begun&&document.visibilityState=='visible'){begun=true;hit('view')}};start();
-  const stop=()=>{if(t0){up+=performance.now()-t0;t0=0}const v=Math.round(up/1000);if(begun&&v>sent){sent=v;hit('time','',v)}};
-  document.addEventListener('visibilitychange',()=>{if(document.visibilityState=='hidden')stop();else{t0=performance.now();start()}});addEventListener('pagehide',stop);
-  const marks=[10,30,60,120,300,600];
-  setInterval(()=>{if(document.visibilityState!='visible')return;const now=Math.round((up+(t0?performance.now()-t0:0))/1000);while(marks.length&&now>=marks[0]){const q=marks.shift();if(q>sent){sent=q;hit('time','',q)}}const m=scrollY+innerHeight*.5;for(const e of document.querySelectorAll('main>section[id],footer')){const id=e.id||'footer';if(SEC[id]&&!seen[id]&&e.offsetTop<=m&&e.offsetTop+e.offsetHeight>m){seen[id]=1;hit('section',SEC[id])}}},1000);
-  document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href^="http"]');if(!a)return;const h=new URL(a.href).hostname.replace(/^www\./,''),n=(a.querySelector('b,h3')||a).textContent.trim().replace(/\s+/g,' ')||a.getAttribute('aria-label')||'';hit('click',n.slice(0,60)+' | '+h)},true)}}
 /* ===== mini games ===== */
 const MG={
  throw:{n:'Tsinelas Throw',s:'Tsinelas',c:'#FFC21A',k:'#1a1200',i:'a/tsinelas.webp',ps:'64px',art:'a/rosing.webp',h:'Tap the flying cockroaches before they get away. Hits in a row score more. You have 25 seconds.',l:['Watch Aling Rosing','https://www.youtube.com/playlist?list=PLTIjvtxWO-54']},
@@ -582,7 +568,7 @@ const START={
  dodge(){return{lane:1,x:1,rows:[],next:.5,sp:0,lean:0,word:''}}};
 const WORDS=['LATER','TIRED','EXCUSES','SNOOZE','DOUBT','TOO COLD','NOT TODAY','ONE DAY'];
 async function mgGo(){const k=mgKind;if(k=='punch'&&songT()<0){mgPanel('<h3 class="big">Loading the song</h3>');if(!(want&&ac&&ac.state=='running'))snd.click();const t=performance.now();while(songT()<0.05){if(performance.now()-t>12000||!mgOpen||mgKind!=k){if(mgOpen&&mgKind==k)mgPanel('<h3 class="big">No sound yet</h3><p>The song did not start. Check your connection and try again.</p><div class="bs"><button class="btn" data-a="go">Try again</button></div>');return}await new Promise(r=>setTimeout(r,120))}}
- if(!mgOpen||mgKind!=k)return;mgSize();hit('game',MG[k].n);G=Object.assign({k,t:0,sc:0,cb:0,fx:[],shake:0},START[k]());mgp.hidden=true;mg.focus({preventScroll:true})}
+ if(!mgOpen||mgKind!=k)return;mgSize();G=Object.assign({k,t:0,sc:0,cb:0,fx:[],shake:0},START[k]());mgp.hidden=true;mg.focus({preventScroll:true})}
 /* ---- input ---- */
 function mgTap(x,yy){if(!G||G.done)return;
  if(G.k=='throw'){const hx=gw*.10,hy=gh*.70;G.shots.push({x0:hx,y0:hy,x,y:Math.min(yy,gh*.8),a:0});G.arm=1;sfx(300,.09,.12)}
