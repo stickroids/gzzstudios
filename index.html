@@ -155,6 +155,23 @@ h1,h2,h3,p{margin:0}p{text-wrap:balance}.nb{white-space:nowrap}
 .card b{display:block;margin-top:14px;font-size:clamp(18px,1.4vw,23px);font-weight:700;font-stretch:108%;line-height:1.2}
 .card small{display:block;font-size:15px;line-height:1.35;margin-top:4px;opacity:.85}
 </style>
+<style>
+#season .sw{display:grid;grid-template-columns:1.45fr 1fr;gap:clamp(26px,4vw,72px);align-items:center}
+#season .ep{--q:clamp(16px,3.2vw,46px);position:relative;display:block;clip-path:polygon(0 0,100% 0,100% 100%,var(--q) 100%,0 calc(100% - var(--q)));overflow:hidden}
+#season .ep img{width:100%;height:auto;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+#season .ep:hover img{transform:scale(1.04)}
+#season .ep i{position:absolute;right:0;bottom:0;width:clamp(74px,8.6vw,132px);aspect-ratio:1.25;background:#FFC21A;clip-path:polygon(24% 0,100% 0,100% 100%,0 100%);display:grid;place-items:center}
+#season .ep i::after{content:"";width:30%;aspect-ratio:.86;background:#000;clip-path:polygon(0 0,100% 50%,0 100%);margin-left:14%}
+#season .lb{display:inline-block;background:#FFC21A;color:#000;font-weight:750;font-size:16px;line-height:1;padding:10px 20px 11px;clip-path:polygon(9px 0,100% 0,calc(100% - 9px) 100%,0 100%)}
+#season h3{font-size:clamp(46px,5.6vw,100px);margin:18px 0 20px}
+#season b{display:block;font-size:clamp(20px,1.7vw,27px);line-height:1.2;font-weight:750;margin-bottom:10px}
+#season p{font-size:clamp(17px,1.3vw,20px);max-width:30em;margin-bottom:24px;text-wrap:pretty}
+#season small{display:block;margin-top:16px;font-size:16px;opacity:.85}
+@media(max-width:860px){#season .sw{grid-template-columns:1fr}}
+#sthead .s1{display:inline-block;margin-top:14px;padding:11px 24px 12px;background:#000;color:#fff;font-weight:750;line-height:1;text-decoration:none;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+@media(max-width:760px),(max-aspect-ratio:17/20){#sthead{max-width:none}#sthead p{max-width:11em}#sthead .s1{position:absolute;right:0;top:-2px;margin:0;font-size:16px;padding:14px 20px 15px}}
+</style>
+<section class="room" id="season" style="--g:#042329;--t:#fff" aria-labelledby="ssh3"><div class="wrap sw"><a class="ep" href="https://www.youtube.com/watch?v=wXppTbskCQc" aria-label="Watch Stickroids Season 1, Episode 1 on YouTube"><img src="a/ep1.webp" width="1280" height="720" alt="Kai, a boy in a white hoodie, stands up to Fear in a frozen underground station" loading="lazy"><i></i></a><div><span class="lb">New anime series</span><h3 class="big" id="ssh3">Season 1 is here.</h3><b>Episode 1: It’s Just a Video</b><p>Every night, Kai watches the same golden fighter who never stays down. Everybody tells him it’s just a video. Then a whole underground station freezes around him.</p><a class="btn" href="https://www.youtube.com/watch?v=wXppTbskCQc">Watch Episode 1</a><small>Full episode, 10 minutes. Episode 2 is next.</small></div></div></section>
 <section class="room" style="--g:#fff;--t:#000"><div class="wrap top"><h3 class="big">The voices in your head can fight.</h3><a class="btn" href="https://stickroids.github.io">Open the Stickroids site</a></div><div class="rowx" data-row="st"></div></section>
 
 <style>
@@ -294,7 +311,7 @@ footer small{display:block;margin-top:26px;font-size:14px;opacity:.7}
 #mgo span{display:block;overflow:hidden;white-space:nowrap;max-width:0;text-align:left;transition:max-width .45s cubic-bezier(.2,.8,.2,1)}
 #mgo span b{display:block;padding:0 4px 0 30px;font-style:italic;font-weight:850}
 #mgo span b:first-child{font-weight:500;font-style:normal;font-size:14px;opacity:.85}
-#mgb.say #mgo span,#mgb:hover #mgo span,#mgo:focus-visible span{max-width:210px}
+#mgb.tip #mgo span,#mgb:hover #mgo span,#mgo:focus-visible span{max-width:210px}
 #mgo i{display:block;width:84px;height:64px;background:var(--c,#FFC21A) var(--p) 50% var(--py,50%)/var(--ps,62px) no-repeat;flex:none;transition:background-color .3s}
 #mgb.hop #mgo{animation:mghop .6s cubic-bezier(.3,.7,.3,1)}
 @keyframes mghop{0%,100%{transform:none}25%{transform:translateY(-9px) rotate(-4deg)}55%{transform:translateY(0) rotate(3deg)}}
@@ -345,7 +362,7 @@ $('#tr').innerHTML=[['LIYAB','Music video','5coBjKW7fjI'],['KILIG','3:31','rH2ka
 
 /* six heroes, words from the song "Stick to the grind" */
 const H=[['motivation','Motivation','Gets you started.','#FFF1C2','#1B1300',0],['discipline','Discipline','Keeps you going.','#3E8BFF','#fff',0],['pain','Pain','Makes you stronger.','#E0283C','#fff',0],['hunger','Hunger','Makes you want.','#2BE07A','#04210F',0],['obsession','Obsession','Takes you further.','#2B0E02','#FF8A1F',0],['ego','Ego','Just wants the credit.','#F1E4FF','#6B12C4',0]];
-$('#heroes').innerHTML=H.map(([k,n,l,g,t],i)=>`<div class="hero" style="background:${g};color:${t};z-index:${i+1}"><div class="lay nm big"><b data-fit="${n}">${n}</b></div><div class="lay fig"><i class="gh" style="--m:url(a/p_${k}.webp);background:#ff1f4b"></i><i class="gh" style="--m:url(a/p_${k}.webp);background:#12e6ff"></i><img class="mn" src="a/p_${k}.webp" alt="${n}" ${i>1?'loading="lazy"':''}><img class="sl" src="a/p_${k}.webp" alt="" ${i>1?'loading="lazy"':''}></div><p>${l}</p></div>`).join('')+`<div id="sthead"><h2 class="big">Stickroids</h2><p>Six fighters. Each one is a voice in your head.</p></div>`;
+$('#heroes').innerHTML=H.map(([k,n,l,g,t],i)=>`<div class="hero" style="background:${g};color:${t};z-index:${i+1}"><div class="lay nm big"><b data-fit="${n}">${n}</b></div><div class="lay fig"><i class="gh" style="--m:url(a/p_${k}.webp);background:#ff1f4b"></i><i class="gh" style="--m:url(a/p_${k}.webp);background:#12e6ff"></i><img class="mn" src="a/p_${k}.webp" alt="${n}" ${i>1?'loading="lazy"':''}><img class="sl" src="a/p_${k}.webp" alt="" ${i>1?'loading="lazy"':''}></div><p>${l}</p></div>`).join('')+`<div id="sthead"><h2 class="big">Stickroids</h2><p>Six fighters. Each one is a voice in your head.</p><a class="s1" href="#season">Season 1 is here</a></div>`;
 const hero=$$('.hero').map(e=>({e,n:$('.nm',e),i:$('.fig',e),m:$('.mn',e),s:$('.sl',e),g:$$('.gh',e),p:$('p',e)}));
 
 /* five doors */
@@ -406,7 +423,8 @@ function drawHeroes(p){const n=H.length,q=cl(p)*(n-.25),bt=beat();
   let fx=(mob?W/2-iw/2:W-iw+70)+mx*-34+(mob?lerp(.03,-.03,l)*W:lerp(.0,-.02,l)*W);if(mob&&CUT[i])fx=Math.max(fx,W-iw+10); /* these pictures end in a straight cut: keep it off the screen */
   set(o.i,fx,my*-14+lerp(26,0,out(cl(l*2.4)))+(mob?Math.max(0,o.i.offsetHeight-(Hh*.88-Math.max(Hh*.195,156)-40)):0),lerp(1.12,1,out(cl(l*1.6))));
   pulse(o,bt);o.p.style.opacity=mp(l,.22,.36)});
- const hd=$('#sthead');hd.style.opacity=1-mp(q,.45,.7);hd.style.color=H[0][4]}
+ const hd=$('#sthead');hd.style.opacity=1-mp(q,.45,.7);hd.style.visibility=q>=.7?'hidden':'visible'; /* so its link can't be tapped once it has faded */
+ hd.style.color=H[0][4]}
 
 /* press and hold: plays the ignition frame by frame */
 const N=38,fr=[];let holding=false,pw=0,seen=false,vaiT=0;
@@ -483,7 +501,7 @@ let mgOpen=false;const LY=[[['Same',11.10,1],['time.',11.50,1.15]],[['Same',13.7
 [['Not',100.95,.85],['fast.',101.45,1.3],['Not',102.0,.85],['loud.',102.44,1.3]],
 [['Every',105.85,1.2],['day.',106.29,1.5]],
 [['Tomorrow.',116.6,1.35]]];
-document.fonts.load('40px Michroma','A');const ly=$('#ly'),quiet=[$('#tools'),$('#betatest')];let lyN=[],lyKey='';
+document.fonts.load('40px Michroma','A');const ly=$('#ly'),quiet=[$('#season'),$('#tools'),$('#betatest')];let lyN=[],lyKey='';
 LY.forEach((l,i)=>{const e=l[l.length-1][1],nx=LY[i+1]?LY[i+1][0][1]:LOOP;l.end=Math.min(e+1.5,nx+.1);l.at=l[0][1]-.12});
 function lyLay(l){ly.textContent='';const n=l.length,hw=innerWidth,hh=innerHeight,ph=hw<=760||hw/hh<.85,top=ph?hh*.12:Math.min(110,hh*.16),bot=hh*(ph?.9:.95),done=[],ob=$$('.ttl,#sthead,.hero .nm b,.hero p,.say,#cue,#lyb,#gbox,.room h3,.room .btn').concat(wd.filter(e=>e.style.opacity>.05)).map(e=>e.getBoundingClientRect()).filter(q=>q.width&&q.bottom>0&&q.top<hh); /* keep clear of the titles */
  lyN=l.map(([w,t,z],i)=>{const b=document.createElement('b');b.textContent=w;let f=(ph?Math.min(hw*.09,hh*.062):Math.min(hw*.049,hh*.107))*z*(n==1?1.25:1);b.style.fontSize=f+'px';ly.append(b);
@@ -514,13 +532,13 @@ document.addEventListener('visibilitychange',()=>{if(!ac)return;if(document.hidd
 $$('.cd').forEach(b=>b.addEventListener('click',async()=>{const t=b.textContent;try{await navigator.clipboard.writeText(b.dataset.code);b.textContent='Code copied'}catch(_){b.textContent='Code: '+b.dataset.code}setTimeout(()=>b.textContent=t,2200)}));
 /* phone menu */
 const menu=$('#menu');$('#mb').addEventListener('click',()=>menu.showModal());$('#mx').addEventListener('click',()=>menu.close());$$('nav a',menu).forEach(a=>a.addEventListener('click',()=>menu.close()));
-const links=$$('a[href^="#"]');links.forEach(a=>a.addEventListener('click',e=>{const s=$(a.getAttribute('href'));if(!s)return;e.preventDefault();const to=s.offsetTop+(s.id=='top'?0:s.id=='stickroids'?2:s.id=='tools'||s.id=='betatest'?0:Hh*.12);scrollTo({top:to,behavior:'instant'});y=to}));
+const links=$$('a[href^="#"]');links.forEach(a=>a.addEventListener('click',e=>{const s=$(a.getAttribute('href'));if(!s)return;e.preventDefault();const to=s.offsetTop+(s.id=='top'?0:s.id=='stickroids'?2:s.id=='tools'||s.id=='betatest'||s.id=='season'?0:Hh*.12);scrollTo({top:to,behavior:'instant'});y=to}));
 let rw=0;addEventListener('resize',()=>{if(innerWidth!=rw||!mob){rw=innerWidth;size()}});
 /* ===== mini games ===== */
 const MG={
  throw:{n:'Tsinelas Throw',s:'Tsinelas',c:'#FFC21A',k:'#1a1200',i:'a/tsinelas.webp',ps:'64px',art:'a/rosing.webp',h:'Tap the flying cockroaches before they get away. Hits in a row score more. You have 25 seconds.',l:['Watch Aling Rosing','https://www.youtube.com/playlist?list=PLTIjvtxWO-54']},
  punch:{n:'Beat Punch',s:'Punch',c:'#E0283C',k:'#fff',i:'a/p_motivation.webp',ps:'78px',py:'8%',art:'a/p_motivation.webp',h:'Tap when a shadow reaches the ring. It lands on the beat of the song, so turn your volume up.',l:['Hear the full song','https://open.spotify.com/track/5szbxOYSBChDyWEWlc3EoK']},
- dodge:{n:'Dodge',s:'Dodge',c:'#3E8BFF',k:'#fff',i:'a/p_discipline.webp',ps:'84px',py:'6%',art:'a/p_discipline.webp',h:'Discipline keeps his hands in his pockets. Tap left or right to dodge the excuses. It gets faster.',l:['Watch Stickroids','https://www.youtube.com/@stickroids']}};
+ dodge:{n:'Dodge',s:'Dodge',c:'#3E8BFF',k:'#fff',i:'a/p_discipline.webp',ps:'84px',py:'6%',art:'a/p_discipline.webp',h:'Discipline keeps his hands in his pockets. Tap left or right to dodge the excuses. It gets faster.',l:['Watch Episode 1','https://www.youtube.com/watch?v=wXppTbskCQc']}};
 const mb=$('#mgb'),mg=$('#mg'),mgv=$('#mgv'),mgp=$('#mgp'),mcv=$('#mgs canvas'),mx2=mcv.getContext('2d'),[hudA,hudB]=$$('#mgh span');
 const ss=(k,v)=>{try{if(v===undefined)return sessionStorage.getItem(k);sessionStorage.setItem(k,v)}catch(_){return null}},best=(k,v)=>{try{if(v===undefined)return +localStorage.getItem('gzz-best-'+k)||0;localStorage.setItem('gzz-best-'+k,v)}catch(_){return 0}};
 let mgKind='throw',mgHid=ss('gzz-mini')=='off',mgSeen={},mgSaid=false,G=null,mgY=0,gw=0,gh=0,mgFrom=null;
@@ -530,7 +548,7 @@ const pic={};const load=u=>{if(!pic[u]){pic[u]=new Image;pic[u].src=u}return pic
 const mgMap={stickroids:'punch',alingrosing:'throw',gzzflix:'throw',iceeyxxx:'punch',games:'dodge'},mgSecs=$$('main>section, footer');
 function mgPlace(){let cur=null,last=null;const m=y+Hh*.72;for(const e of mgSecs){if(e.id)last=e.id;if(e.tagName=='FOOTER')last='footer';if(e.offsetTop<=m)cur=e.id||(e.tagName=='FOOTER'?'footer':last)}
  const k=mgMap[cur=='persona'?'':cur],show=!!k&&!mgHid&&!mgOpen&&!menu.open;mb.classList.toggle('on',show);if(!show||mgSeen.now==k)return;mgSeen.now=k;const M=MG[k],o=$('#mgo i').style;mgKind=k;o.setProperty('--c',M.c);o.setProperty('--p',`url(${M.i})`);o.setProperty('--ps',M.ps);o.setProperty('--py',M.py||'50%');$('#mgn').textContent=M.n;
- if(!mgSaid){mgSaid=true;mb.classList.add('say');setTimeout(()=>mb.classList.remove('say'),4200)}else if(!mgSeen[k]&&!calm){mb.classList.remove('hop');void mb.offsetWidth;mb.classList.add('hop')}mgSeen[k]=1}
+ if(!mgSaid){mgSaid=true;mb.classList.add('tip');setTimeout(()=>mb.classList.remove('tip'),4200)}else if(!mgSeen[k]&&!calm){mb.classList.remove('hop');void mb.offsetWidth;mb.classList.add('hop')}mgSeen[k]=1}
 setInterval(mgPlace,200);
 function mgShow(k){mgFrom=document.activeElement;mgOpen=true;mgY=scrollY;mg.classList.add('on');mgv.classList.add('on');mb.classList.remove('on');mgPick(k);requestAnimationFrame(mgLoop)}
 function mgHide(){if(!mgOpen)return;mgOpen=false;G=null;mg.classList.remove('on');mgv.classList.remove('on');if(mgFrom&&mgFrom.focus)mgFrom.focus({preventScroll:true})}
