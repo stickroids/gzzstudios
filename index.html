@@ -146,6 +146,9 @@ h1,h2,h3,p{margin:0}p{text-wrap:balance}.nb{white-space:nowrap}
 .top{display:flex;justify-content:space-between;align-items:end;gap:28px;flex-wrap:wrap;margin-bottom:34px}
 .top h3{font-size:clamp(34px,5.4vw,92px);max-width:11em}
 .room .btn{background:var(--t);color:var(--g)}
+.won{display:flex;flex-wrap:wrap;gap:10px 4px}.won p{display:none}.room .won .btn{color:#C21F55;white-space:nowrap;flex-shrink:0;padding:0 24px}.room .won .btn:hover{background:#000;color:#fff}
+@media(min-width:1700px){.top:has(.won){flex-wrap:nowrap;align-items:center}.top:has(.won) h3{font-size:min(5vw,84px);white-space:nowrap}.won{flex-wrap:nowrap}}
+@media(max-width:760px){.won{width:100%}.won p{display:block;width:100%;font-weight:650;font-size:17px;margin:0}.won span{display:none}.room .won .btn{flex:1 1 auto;justify-content:center;padding:0 16px}}
 .rowx{display:flex;gap:clamp(12px,1.6vw,26px);overflow-x:auto;scroll-snap-type:x proximity;padding:20px clamp(18px,4vw,64px) 30px;scrollbar-width:none;perspective:1400px}
 .rowx::-webkit-scrollbar{display:none}
 .card{flex:0 0 clamp(270px,33vw,560px);scroll-snap-align:center;text-decoration:none;color:inherit;transform-style:preserve-3d;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
@@ -224,7 +227,7 @@ h1,h2,h3,p{margin:0}p{text-wrap:balance}.nb{white-space:nowrap}
 @media(max-height:500px) and (min-aspect-ratio:17/20){#scr{width:min(56vw,92vh);top:52%}#gbox{bottom:calc(12px + var(--tb))}#gbox p{display:none}}
 </style>
 <section class="pin" id="gzzflix"><div class="stage"><div id="bthw"><img id="bth" class="lay" src="a/booth.webp" alt="" loading="lazy"></div><h2 class="big ttl" id="gft" data-t=".62">GZZFlix</h2><div id="cplw"><img id="cpl" class="lay" src="a/couple.webp" alt="Gi-hoon kissing So-yeon on the cheek" loading="lazy"></div><p class="say" id="gfs">Short love stories, big butterflies. <span class="nb">Gi-hoon</span> looks dangerous. <span class="nb">So-yeon</span> steals his socks.</p></div></section>
-<section class="room" style="--g:#F2487C;--t:#fff"><div class="wrap top"><h3 class="big"><span class="nb">Gi-hoon</span> and <span class="nb">So-yeon.</span></h3><a class="btn" style="color:#C21F55" href="https://www.youtube.com/@GZZFlixStudios">Watch GZZFlix</a></div><div class="rowx" data-row="gf"></div></section>
+<section class="room" style="--g:#F2487C;--t:#fff"><div class="wrap top"><h3 class="big"><span class="nb">Gi-hoon</span> and <span class="nb">So-yeon.</span></h3><div class="won"><p>Watch on</p><a class="btn" href="https://www.youtube.com/@GZZFlixStudios" aria-label="Watch GZZFlix on YouTube"><span>Watch on&nbsp;</span>YouTube</a><a class="btn" href="https://www.facebook.com/GZZFlix" aria-label="Watch GZZFlix on Facebook"><span>Watch on&nbsp;</span>Facebook</a><a class="btn" href="https://www.tiktok.com/@gzzflix" aria-label="Watch GZZFlix on TikTok"><span>Watch on&nbsp;</span>TikTok</a></div></div><div class="rowx" data-row="gf"></div></section>
 
 <section class="pin" id="iceeyxxx"><div class="stage"><div class="wipe" id="blue"></div><h2 class="big ttl" id="ict" data-t=".93">ICEEYXXX</h2><img id="ice" class="lay" src="a/icee.webp" alt="ICEEYXXX, a masked girl with one red eye and one blue eye" loading="lazy"><p class="say" id="ics">Filipino drift phonk and hip-hop, made for late drives. One red eye, one blue.</p></div></section>
 <style>
