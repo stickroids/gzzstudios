@@ -149,7 +149,7 @@ h1,h2,h3,p{margin:0}p{text-wrap:balance}.nb{white-space:nowrap}
 .rowx::-webkit-scrollbar{display:none}
 .card{flex:0 0 clamp(270px,33vw,560px);scroll-snap-align:center;text-decoration:none;color:inherit;transform-style:preserve-3d;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .card.tall{flex-basis:clamp(214px,20vw,340px)}
-.card div{overflow:hidden;clip-path:polygon(0 0,calc(100% - 46px) 0,100% 46px,100% 100%,46px 100%,0 calc(100% - 46px));background:#0003}
+.card div{overflow:hidden;clip-path:polygon(0 0,calc(100% - 46px) 0,100% 46px,100% 100%,20px 100%,0 calc(100% - 20px));background:#0003}
 .card img{width:100%;height:auto;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .card:hover img{transform:scale(1.06)}
 .card b{display:block;margin-top:14px;font-size:clamp(18px,1.4vw,23px);font-weight:700;font-stretch:108%;line-height:1.2}
@@ -355,7 +355,7 @@ const io=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2,out=t=>1-Math.pow(1-t,3);
 const S='https://www.youtube.com/shorts/',YT='https://www.youtube.com/watch?v=',IG='https://www.instagram.com/reel/';
 const rows={
 st:[['st1','PAIN: The Debt','Film, 8 minutes',YT+'RAPkFhpNspc'],['st2','Pain vs NULL','Fight',IG+'DhJFg8xppG3'],['st3','Motivation vs Comfort','Fight',IG+'DhKiDKMpa5Y'],['st4','Obsession vs Anxiety','Fight',IG+'DhJJenSS-IU'],['st5','Discipline vs Doubt','Fight',IG+'DhJ47TvJ4gM']],
-ar:[['ar1','A Day with Aling Rosing','Episode 1, 9 minutes',YT+'CAn5IqipAbg'],['ar2','Claws vs Walis','Episode 2, 10 minutes',YT+'jqjNL68L438'],['ar0','Aling Rosing shorts','Quick fights','https://www.youtube.com/playlist?list=PLMIX6G2YFl_c']],
+ar:[['ar3','Wings vs Tsinelas','New: Episode 3',YT+'aZgUbRf0Q6g'],['ar1','A Day with Aling Rosing','Episode 1, 9 minutes',YT+'CAn5IqipAbg'],['ar2','Claws vs Walis','Episode 2, 10 minutes',YT+'jqjNL68L438'],['ar0','Aling Rosing shorts','Quick fights','https://www.youtube.com/playlist?list=PLMIX6G2YFl_c']],
 gf:[['gy1','Top of the Tree','He won’t let her reach the star',S+'3EVqQzK8MYI'],['gy2','Snack Negotiations','Who is really in charge of the cart?',S+'wdc5lADysM4'],['gy3','Sock Thief','She keeps stealing his socks',S+'WfnUTmFpYlI'],['gy4','Midnight Ramen','He wouldn’t let her cook',S+'hek6Urj5gQo'],['gy5','Carry Me Home','“My feet hurt” worked again',S+'OS-QRUglmQI'],['gy6','The One She Kept','4 photos, and she only kept one',S+'P-b8ltoLPWU'],['gy7','Jump Scare','The tough guy picked the horror movie',S+'uR8gMdfYwNA'],['gy8','Quality Control','She cooks. He “tests”',S+'cXvh6_7Uea4']]};
 $$('[data-row]').forEach(r=>{const tall=r.dataset.row=='gf';r.innerHTML=rows[r.dataset.row].map(([i,t,k,u])=>`<a class="card${tall?' tall':''}" href="${u}"><div><img src="a/${i}.webp" alt="" loading="lazy" width="${tall?540:960}" height="${tall?960:540}"></div><b>${t}</b><small>${k}</small></a>`).join('')});
 $('#tr').innerHTML=[['LIYAB','Music video','5coBjKW7fjI'],['KILIG','3:31','rH2kaEtNwX8'],['TADHANA','3:22','FwNd9D9HddE'],['HIMIG MO','4:03','f2tp1ORcts0'],['SISTEMA','3:40','Qx3AMGg04Hg'],['BINHI','Full EP, 15 min','ZxtALHaYae0']].map(([t,k,v])=>`<li><a href="${YT+v}"><b class="big">${t}</b><span>${k}</span></a></li>`).join('');
