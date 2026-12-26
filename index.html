@@ -292,10 +292,23 @@ h1,h2,h3,p{margin:0}p{text-wrap:balance}.nb{white-space:nowrap}
 .cr .btn{background:#000;color:#fff;min-width:176px;justify-content:center;white-space:nowrap}
 .cr .cd{background:none;color:#000;border:0;font:700 17px Saira,sans-serif;padding:0;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
 @media(max-width:760px){.cr li{grid-template-columns:1fr;gap:4px;padding:20px 0 22px}.cr .ro{text-align:left;font-size:16px}.cr .big{font-size:12.5vw}.cr .ac{align-items:flex-start;text-align:left;margin-top:12px}.cr .btn{min-width:0}}
+/* Higgsfield is the highlighted row: black slanted plate, breathing glow, a shine that crosses it on loop */
+#tools .cr li.hf{position:relative;isolation:isolate;color:#fff;border-color:transparent;margin:0 0 20px}
+#tools .hf::before,#tools .hf::after{content:"";position:absolute;inset:0 calc(-1*clamp(8px,1.5vw,30px));transform:skewX(-15.5deg);pointer-events:none}#tools{overflow-x:clip}
+#tools .hf::before{z-index:-1;background:linear-gradient(90deg,transparent 40%,rgba(255,255,255,.05) 44%,rgba(255,226,170,.42) 50%,rgba(255,255,255,.05) 56%,transparent 60%) 140% 0/260% 100% no-repeat,#000;box-shadow:inset 0 0 0 2px rgba(255,236,200,.75)}
+#tools .hf::after{z-index:-2;background:#FFF1C9;filter:blur(24px);opacity:.75}
+#tools .hf b{color:transparent;background:linear-gradient(105deg,#fff 42%,#FFC21A 47%,#FF6A1A 50%,#FFC21A 53%,#fff 58%) 140% 0/260% 100% no-repeat,#fff;-webkit-background-clip:text;background-clip:text;padding:.12em .12em .16em 0;margin:-.12em 0 -.16em}
+#tools .hf .btn{background:#fff;color:#000}#tools .hf .btn:hover{background:#FFC21A;color:#000}
+@media(prefers-reduced-motion:no-preference){
+#tools .hf::before,#tools .hf b{animation:hfs 3.4s linear infinite}
+#tools .hf::after{animation:hfg 3.4s ease-in-out infinite}}
+@keyframes hfs{0%,12%{background-position:140% 0,0 0}62%,100%{background-position:-40% 0,0 0}}
+@keyframes hfg{0%,100%{opacity:.45}45%{opacity:1}}
+@media(max-width:760px){#tools .hf::before,#tools .hf::after{inset:0 -9px;transform:skewX(-3deg)}#tools .cr li.hf{padding-left:10px;padding-right:10px}}
 </style>
 <section class="room" id="tools" style="--g:#FF6A1A;--t:#000"><div class="wrap"><div class="top"><h3 class="big">The toolkit.</h3><p>AI tools for films, voices and music. We earn a commission if you buy a plan through the affiliate links, at no extra cost to you.</p></div>
 <ul class="cr">
-<li><span class="ro">Films and animation</span><b class="big">Higgsfield</b><div class="ac"><a class="btn" rel="sponsored noopener" href="https://higgsfield.ai?fpr=gzzstudios">Try Higgsfield</a><small>Affiliate link. GZZ Studios is a Higgsfield Creative Partner.</small></div></li>
+<li class="hf"><span class="ro">Films and animation</span><b class="big">Higgsfield</b><div class="ac"><a class="btn" rel="sponsored noopener" href="https://higgsfield.ai?fpr=gzzstudios">Try Higgsfield</a><small>Affiliate link. GZZ Studios is a Higgsfield Creative Partner.</small></div></li>
 <li><span class="ro">Voices and sound</span><b class="big">ElevenLabs</b><div class="ac"><a class="btn" rel="sponsored noopener" href="https://try.elevenlabs.io/n9s7pfmjzpq0">Try ElevenLabs</a><small>Affiliate link</small></div></li>
 <li><span class="ro">Video</span><b class="big">Runway</b><div class="ac"><a class="btn" rel="sponsored noopener" href="https://runwayml.com">Try Runway</a><button class="cd" data-code="stickroids25">Copy code stickroids25</button><small>25% off any plan. We earn a commission.</small></div></li>
 <li><span class="ro">Music</span><b class="big">Suno</b><div class="ac"><a class="btn" rel="sponsored noopener" href="https://suno.com/invite/@icephonkyou">Try Suno</a><small>Invite link</small></div></li>
