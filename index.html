@@ -205,6 +205,13 @@ h1,h2,h3,p{margin:0}p{text-wrap:balance}.nb{white-space:nowrap}
 #gzzfights .top{margin:clamp(20px,3vw,44px) 0 clamp(20px,3vw,40px);align-items:center}
 #gzzfights .top p{font-size:clamp(19px,1.7vw,28px);line-height:1.35;font-weight:600;max-width:24em;margin:0}
 @media(min-width:900px){#gzzfights .rowx{max-width:1680px;margin:auto}#gzzfights .card{flex:1 1 0}}
+#gzzfights .pk{display:grid;grid-template-columns:1.75fr 1fr;gap:clamp(24px,3.6vw,64px);align-items:center;margin:0 0 clamp(26px,3.4vw,52px)}
+#gzzfights .pv{display:block;overflow:hidden;aspect-ratio:16/9;background:#1a0000;clip-path:polygon(0 0,calc(100% - 64px) 0,100% 64px,100% 100%,28px 100%,0 calc(100% - 28px))}
+#gzzfights .pv video{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}#gzzfights .pv:hover video{transform:scale(1.03)}
+#gzzfights .nw{display:inline-block;background:#fff;color:#860000;font-weight:750;font-size:16px;line-height:1;padding:10px 20px 11px;clip-path:polygon(9px 0,100% 0,calc(100% - 9px) 100%,0 100%)}
+#gzzfights .pk h3{font-size:clamp(44px,5.6vw,104px);line-height:.95;margin:16px 0 14px}
+#gzzfights .pk p{font-size:clamp(17px,1.4vw,23px);line-height:1.45;font-weight:500;max-width:24em;margin:0 0 24px}
+@media(max-width:860px){#gzzfights .pk{grid-template-columns:1fr;gap:20px}#gzzfights .pv{clip-path:polygon(0 0,calc(100% - 36px) 0,100% 36px,100% 100%,18px 100%,0 calc(100% - 18px))}}
 #gzzfights .btn{color:#860000}#gzzfights .btn:hover{background:#000;color:#fff}
 @media(prefers-reduced-motion:no-preference){
 #gzzfights.w #fgt::before{transform:translateX(-60vw)}#gzzfights.w #fgt::after{transform:translateX(60vw)}
@@ -214,7 +221,8 @@ h1,h2,h3,p{margin:0}p{text-wrap:balance}.nb{white-space:nowrap}
 #gzzfights.w.in .card{opacity:1;translate:0 0;transition:translate .6s cubic-bezier(.12,.9,.2,1),opacity .25s,transform .35s cubic-bezier(.2,.7,.2,1)}
 #gzzfights.w.in .card:nth-child(2),#gzzfights.w.in .card:nth-child(3){transition-delay:.12s,.12s,0s}}
 </style>
-<section class="room" id="gzzfights" style="--g:#860000;--t:#fff" aria-labelledby="fgt"><div class="wrap"><h2 class="big" id="fgt" data-x="GZZFights">GZZFights</h2><div class="top"><p>Animated fight scenes, pure adrenaline. Every fighter has their own style.</p><a class="btn" href="https://www.youtube.com/@GZZFights/shorts">Watch the fights</a></div></div><div class="rowx" data-row="fi"></div></section>
+<section class="room" id="gzzfights" style="--g:#860000;--t:#fff" aria-labelledby="fgt"><div class="wrap"><h2 class="big" id="fgt" data-x="GZZFights">GZZFights</h2><div class="top"><p>Animated fight scenes, pure adrenaline. Every fighter has their own style.</p><a class="btn" href="https://www.youtube.com/@GZZFights/shorts">Watch the fights</a></div>
+<div class="pk"><a class="pv" href="https://www.instagram.com/p/DhajKfmAsVr/" aria-label="Watch Peekabo on Instagram"><video id="pkv" src="a/peek.mp4" poster="a/peek.webp" width="1120" height="632" muted loop playsinline preload="none"></video></a><div><span class="nw">New fight</span><h3 class="big">Peekabo.</h3><p>One is fast and hard to hit. The other keeps missing, learns from it, and comes back closer each time.</p><a class="btn" href="https://www.instagram.com/p/DhajKfmAsVr/">Watch with sound</a></div></div></div><div class="rowx" data-row="fi"></div></section>
 
 <style>
 #gzzflix{height:260vh}
@@ -601,7 +609,7 @@ snd.addEventListener('click',()=>{if(want&&ac&&ac.state=='running'){want=false;s
 document.addEventListener('visibilitychange',()=>{if(!ac)return;if(document.hidden)ac.suspend();else wake()});
 $$('.cd').forEach(b=>b.addEventListener('click',async()=>{const t=b.textContent;try{await navigator.clipboard.writeText(b.dataset.code);b.textContent='Code copied'}catch(_){b.textContent='Code: '+b.dataset.code}setTimeout(()=>b.textContent=t,2200)}));
 /* phone menu */
-if(window.IntersectionObserver){const f=$('#gzzfights');f.classList.add('w');const io=(e,c,t)=>new IntersectionObserver((v,o)=>{if(v.some(x=>x.isIntersecting)){f.classList.add(c);o.disconnect()}},{threshold:t}).observe(e);io($('.wrap',f),'on',.35);io($('.rowx',f),'in',.18)}
+if(window.IntersectionObserver){const f=$('#gzzfights');f.classList.add('w');const io=(e,c,t)=>new IntersectionObserver((v,o)=>{if(v.some(x=>x.isIntersecting)){f.classList.add(c);o.disconnect()}},{threshold:t}).observe(e);io($('#fgt'),'on',.5);const pk=$('#pkv');if(!calm)new IntersectionObserver(v=>{const e=v[v.length-1];if(e.isIntersecting)pk.play().catch(()=>{});else pk.pause()},{threshold:.25}).observe(pk);io($('.rowx',f),'in',.18)}
 const menu=$('#menu');$('#mb').addEventListener('click',()=>menu.showModal());$('#mx').addEventListener('click',()=>menu.close());$$('nav a',menu).forEach(a=>a.addEventListener('click',()=>menu.close()));
 {const c=$('.ej .cr');if(window.IntersectionObserver){c.classList.add('w');new IntersectionObserver((v,o)=>{if(v[0].isIntersecting){c.classList.add('on');o.disconnect()}},{threshold:.6}).observe(c)}}
 const links=$$('a[href^="#"]');links.forEach(a=>a.addEventListener('click',e=>{const s=$(a.getAttribute('href'));if(!s)return;e.preventDefault();const to=s.offsetTop+(s.id=='top'?0:s.id=='stickroids'?2:s.id=='gzzfights'||s.id=='tools'||s.id=='betatest'||s.id=='season'?0:Hh*.12);scrollTo({top:to,behavior:'instant'});y=to}));
