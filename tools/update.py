@@ -8,6 +8,7 @@ OUT, PICS = os.path.join(ROOT, 'latest.js'), os.path.join(ROOT, 'a', 'n')
 KEEP_EPISODES, KEEP_SHORTS, KEEP_FILMS, KEEP_LOVE, KEEP_SONGS = 10, 10, 3, 10, 7
 LONG = 180                      # seconds; anything shorter is not "long format"
 NOT_LOVE = r'kunwari lang|every summer|mali ang na.?send'   # taken off the site by EJ
+ALING = r'aling\s*rosing|tsinelas'   # EJ: no Aling Rosing content in the GZZFights section
 OLDEST_FILM = 'RAPkFhpNspc'     # PAIN: The Debt. Older Stickroids videos stay off the row
 EMOJI = r'[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\u200d\ufe0f]+'
 KEEP_CAPS = {'GZZ', 'MMA', 'UFC', 'NULL', 'VAI', 'APEX', 'PAIN', 'AI'}
@@ -176,6 +177,7 @@ def stickroids(new, old):
 def fights(new, old):
     """New Shorts from both channels. YouTube does not say when a Short came out, so the first time it is seen counts."""
     lists = [channel('GZZFights', 'shorts'), channel('GZZStudios', 'shorts')]
+    lists = [[x for x in l if not re.search(ALING, x[1], re.I)] for l in lists]
     seen, titles = list(old.get('seen', [])), {v: t for l in lists for v, t, _ in l}
     fresh = [v for l in lists for v, _, _ in l if v not in seen]
     seen = [v for v in fresh + seen if v in titles]
@@ -227,17 +229,21 @@ def instagram(new, old):
     s = fetch('https://www.instagram.com/gzzstudios/embed/').decode('utf8', 'replace')
     c = json.loads(json.loads('"' + re.search(r'"contextJSON":"((?:[^"\\]|\\.)*)"', s)[1] + '"'))
     posts = [p['shortcode_media'] for p in c['context']['graphql_media']]
+    says = lambda p: ' '.join(e['node']['text'] for e in (p.get('edge_media_to_caption') or {}).get('edges') or [])
+    posts = [p for p in posts if not re.search(ALING, says(p), re.I)]
+    if not posts:
+        raise ValueError('only Aling Rosing posts there now')
     p = max(posts, key=lambda p: p.get('taken_at_timestamp') or int(p['id']))
     edges = (p.get('edge_media_to_caption') or {}).get('edges') or []
     cap = edges[0]['node']['text'] if edges else ''
     lines = [re.sub(r'\s+', ' ', re.sub(EMOJI, ' ', re.sub(r'[#@][\w.]+', '', l))).strip() for l in cap.split('\n')]
     lines = [l for l in lines if re.search(r'\w', l)]
     title = re.sub(r'[.\s]*$', '', lines[0]) if lines else 'New from the arena'
-    if not re.search(r'[!?]$', title):
+    if not re.search(r'[!?]$|[.!?]["\u201d]$', title):
         title += '.'
     text = ''
     for l in lines[1:]:
-        if re.match(r'(new fight from|watch it with|made with|follow|link in)', l, re.I):
+        if re.match(r'(new fight from|watch it with|made (with|in|on|by)|follow|link in)', l, re.I):
             continue
         if len(text) + len(l) > 190:
             break
