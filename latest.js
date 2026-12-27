@@ -1,13 +1,23 @@
 window.LATEST={
 "ar": [
 {
+"id": "hwHEOYCZwbI",
+"s": 1,
+"n": 6,
+"t": "Pickleball vs Tsinelas",
+"sec": 1402,
+"u": "https://www.youtube.com/watch?v=hwHEOYCZwbI",
+"k": "New: Episode 6",
+"i": "a/n/hwHEOYCZwbI.jpg"
+},
+{
 "id": "TCPqhdbouqQ",
 "s": 1,
 "n": 5,
 "t": "Kicks vs Tsinelas",
 "sec": 1089,
 "u": "https://www.youtube.com/watch?v=TCPqhdbouqQ",
-"k": "New: Episode 5",
+"k": "Episode 5, 18 minutes",
 "i": "a/n/TCPqhdbouqQ.jpg"
 },
 {
@@ -149,5 +159,119 @@ window.LATEST={
 "i": "a/n/ig_DhajKfmAsVr.jpg",
 "w": 720,
 "h": 1280
+},
+"gf": [
+{
+"id": "CIVsXARCF7U",
+"t": "She Thought He Couldn&#x27;t Hear Her Over the Hair Dryer",
+"k": "Gi-hoon and So-yeon",
+"u": "https://www.youtube.com/shorts/CIVsXARCF7U",
+"i": "a/n/CIVsXARCF7U.jpg"
+},
+{
+"id": "Ag-CyEJN6bg",
+"t": "Is That a Potato?",
+"k": "He Kept Her Drawing Anyway",
+"u": "https://www.youtube.com/shorts/Ag-CyEJN6bg",
+"i": "a/n/Ag-CyEJN6bg.jpg"
+},
+{
+"id": "3EVqQzK8MYI",
+"t": "Top of the Tree",
+"k": "He won&#x27;t let her reach the star",
+"u": "https://www.youtube.com/shorts/3EVqQzK8MYI",
+"i": "a/n/3EVqQzK8MYI.jpg"
+},
+{
+"id": "OS-QRUglmQI",
+"t": "Carry Me Home",
+"k": "&quot;My feet hurt&quot; worked again",
+"u": "https://www.youtube.com/shorts/OS-QRUglmQI",
+"i": "a/n/OS-QRUglmQI.jpg"
+},
+{
+"id": "RB36ttPya1M",
+"t": "My Car, My Playlist",
+"k": "His car. Her rules.",
+"u": "https://www.youtube.com/shorts/RB36ttPya1M",
+"i": "a/n/RB36ttPya1M.jpg"
+},
+{
+"id": "cXvh6_7Uea4",
+"t": "Quality Control",
+"k": "She cooks. He &quot;tests&quot;",
+"u": "https://www.youtube.com/shorts/cXvh6_7Uea4",
+"i": "a/n/cXvh6_7Uea4.jpg"
+},
+{
+"id": "P-b8ltoLPWU",
+"t": "The One She Kept",
+"k": "4 photos, and she only kept one",
+"u": "https://www.youtube.com/shorts/P-b8ltoLPWU",
+"i": "a/n/P-b8ltoLPWU.jpg"
+},
+{
+"id": "WfnUTmFpYlI",
+"t": "Sock Thief",
+"k": "She keeps stealing his socks",
+"u": "https://www.youtube.com/shorts/WfnUTmFpYlI",
+"i": "a/n/WfnUTmFpYlI.jpg"
+},
+{
+"id": "uR8gMdfYwNA",
+"t": "Jump Scare",
+"k": "The tough guy picked the horror movie",
+"u": "https://www.youtube.com/shorts/uR8gMdfYwNA",
+"i": "a/n/uR8gMdfYwNA.jpg"
+},
+{
+"id": "wdc5lADysM4",
+"t": "Snack Negotiations",
+"k": "Who is really in charge of the cart?",
+"u": "https://www.youtube.com/shorts/wdc5lADysM4",
+"i": "a/n/wdc5lADysM4.jpg"
 }
+],
+"tr": [
+{
+"id": "5coBjKW7fjI",
+"t": "LIYAB",
+"k": "Music video"
+},
+{
+"id": "lvQh988p_Gw",
+"t": "PAHINGA",
+"k": "3:32"
+},
+{
+"id": "adg3CEYcnlQ",
+"t": "ANINO",
+"k": "3:32"
+},
+{
+"id": "rH2kaEtNwX8",
+"t": "KILIG",
+"k": "3:31"
+},
+{
+"id": "FwNd9D9HddE",
+"t": "TADHANA",
+"k": "3:22"
+},
+{
+"id": "f2tp1ORcts0",
+"t": "HIMIG MO",
+"k": "4:03"
+},
+{
+"id": "Qx3AMGg04Hg",
+"t": "SISTEMA",
+"k": "3:40"
+},
+{
+"id": "ZxtALHaYae0",
+"t": "BINHI",
+"k": "Full EP, 15 min"
+}
+]
 };
