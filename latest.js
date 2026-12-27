@@ -95,13 +95,6 @@ window.LATEST={
 "i": "a/n/SIvuIZAaKpQ.jpg"
 },
 {
-"id": "ZLgWT6itFPY",
-"t": "Aling Rosing vs Kaito",
-"k": "Quick fight",
-"u": "https://www.youtube.com/shorts/ZLgWT6itFPY",
-"i": "a/n/ZLgWT6itFPY.jpg"
-},
-{
 "id": "f-NX4gTEfXE",
 "t": "Ninja vs Taekwondo",
 "k": "He Never Pulls the Sword Out",
@@ -114,13 +107,6 @@ window.LATEST={
 "k": "Quick fight",
 "u": "https://www.youtube.com/shorts/Vz6OstcDlpU",
 "i": "a/n/Vz6OstcDlpU.jpg"
-},
-{
-"id": "ThLG55Ughe0",
-"t": "Lola vs Muay Thai",
-"k": "She Brought Slippers",
-"u": "https://www.youtube.com/shorts/ThLG55Ughe0",
-"i": "a/n/ThLG55Ughe0.jpg"
 },
 {
 "id": "AqFh9cNc5c0",
@@ -142,43 +128,20 @@ window.LATEST={
 "k": "The Cat Only Uses Kicks",
 "u": "https://www.youtube.com/shorts/7cxLOvwWlqM",
 "i": "a/n/7cxLOvwWlqM.jpg"
-},
-{
-"id": "sXnHGsZdlDI",
-"t": "Aling Rosing vs Neko",
-"k": "Quick fight",
-"u": "https://www.youtube.com/shorts/sXnHGsZdlDI",
-"i": "a/n/sXnHGsZdlDI.jpg"
-},
-{
-"id": "jEkAm-HfJHQ",
-"t": "Aling Rosing vs Tambay Riders",
-"k": "Pre-Season Ep 13",
-"u": "https://www.youtube.com/shorts/jEkAm-HfJHQ",
-"i": "a/n/jEkAm-HfJHQ.jpg"
 }
 ],
 "seen": [
 "SIvuIZAaKpQ",
-"ZLgWT6itFPY",
 "f-NX4gTEfXE",
 "Vz6OstcDlpU",
-"ThLG55Ughe0",
 "AqFh9cNc5c0",
 "oRo547-CyJ8",
-"7cxLOvwWlqM",
-"sXnHGsZdlDI",
-"jEkAm-HfJHQ",
-"t3DWtUZhORE",
-"z8ZNp6iQJsQ",
-"2o3Xe48nXU4",
-"CfukFh9KRdg",
-"YxC59jv7auU"
+"7cxLOvwWlqM"
 ],
 "ig": {
 "id": "DhcxWxdtRGG",
-"t": "&quot;Stay down.&quot;.",
-"p": "&quot;Not today.&quot; Getting knocked down is part of it. What counts is what you do in the next few seconds: breathe, get your feet under you, and go again. Made in",
+"t": "&quot;Stay down.&quot;",
+"p": "&quot;Not today.&quot; Getting knocked down is part of it. What counts is what you do in the next few seconds: breathe, get your feet under you, and go again.",
 "u": "https://www.instagram.com/p/DhcxWxdtRGG/",
 "i": "a/n/ig_DhcxWxdtRGG.jpg",
 "w": 1080,
