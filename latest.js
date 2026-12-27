@@ -1,13 +1,23 @@
 window.LATEST={
 "ar": [
 {
+"id": "TCPqhdbouqQ",
+"s": 1,
+"n": 5,
+"t": "Kicks vs Tsinelas",
+"sec": 1089,
+"u": "https://www.youtube.com/watch?v=TCPqhdbouqQ",
+"k": "New: Episode 5",
+"i": "a/n/TCPqhdbouqQ.jpg"
+},
+{
 "id": "2XOk7fsnUEU",
 "s": 1,
 "n": 4,
 "t": "Power-Up vs Tsinelas",
 "sec": 629,
 "u": "https://www.youtube.com/watch?v=2XOk7fsnUEU",
-"k": "New: Episode 4",
+"k": "Episode 4, 10 minutes",
 "i": "a/n/2XOk7fsnUEU.jpg"
 },
 {
