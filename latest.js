@@ -81,6 +81,13 @@ window.LATEST={
 ],
 "fi": [
 {
+"id": "f-NX4gTEfXE",
+"t": "Ninja vs Taekwondo",
+"k": "He Never Pulls the Sword Out",
+"u": "https://www.youtube.com/shorts/f-NX4gTEfXE",
+"i": "a/n/f-NX4gTEfXE.jpg"
+},
+{
 "id": "Vz6OstcDlpU",
 "t": "He Fights With His Hands in His Pockets",
 "k": "Quick fight",
@@ -135,9 +142,17 @@ window.LATEST={
 "k": "2 vs 1",
 "u": "https://www.youtube.com/shorts/t3DWtUZhORE",
 "i": "a/n/t3DWtUZhORE.jpg"
+},
+{
+"id": "z8ZNp6iQJsQ",
+"t": "Aling Rosing vs Mika",
+"k": "Pickleball",
+"u": "https://www.youtube.com/shorts/z8ZNp6iQJsQ",
+"i": "a/n/z8ZNp6iQJsQ.jpg"
 }
 ],
 "seen": [
+"f-NX4gTEfXE",
 "Vz6OstcDlpU",
 "ThLG55Ughe0",
 "AqFh9cNc5c0",
