@@ -36,7 +36,19 @@ def walk(o, keys):
             yield from walk(v, keys)
 
 
-def channel(handle, tab):
+def channel(handle, tab, tries=5):
+    """YouTube now and then answers with a page that has no list in it, so ask again."""
+    for i in range(tries):
+        try:
+            return channel_once(handle, tab)
+        except Exception as e:
+            err = e
+            if i < tries - 1:
+                time.sleep(5 * (i + 1))
+    raise ValueError(f'{handle}/{tab} after {tries} tries: {type(err).__name__} {err}')
+
+
+def channel_once(handle, tab):
     s = fetch(f'https://www.youtube.com/@{handle}/{tab}').decode('utf8', 'replace')
     d = json.loads(re.search(r'var ytInitialData = (\{.*?\});</script>', s, re.S)[1])
     out = []
