@@ -62,15 +62,22 @@ window.LATEST={
 }
 ],
 "ep": {
-"id": "wXppTbskCQc",
+"id": "vdZIMly9MaI",
 "s": 1,
-"n": 1,
-"t": "It&#x27;s Just a Video",
+"n": 2,
+"t": "Nobody Remembers",
 "min": "10 minutes",
+"u": "https://www.youtube.com/watch?v=vdZIMly9MaI",
+"i": "a/n/vdZIMly9MaI.jpg"
+},
+"st": [
+{
+"id": "wXppTbskCQc",
+"t": "It&#x27;s Just a Video",
+"k": "Season 1, Episode 1",
 "u": "https://www.youtube.com/watch?v=wXppTbskCQc",
 "i": "a/n/wXppTbskCQc.jpg"
 },
-"st": [
 {
 "id": "RAPkFhpNspc",
 "t": "PAIN: The Debt",
@@ -80,6 +87,13 @@ window.LATEST={
 }
 ],
 "fi": [
+{
+"id": "ZLgWT6itFPY",
+"t": "Aling Rosing vs Kaito",
+"k": "Quick fight",
+"u": "https://www.youtube.com/shorts/ZLgWT6itFPY",
+"i": "a/n/ZLgWT6itFPY.jpg"
+},
 {
 "id": "f-NX4gTEfXE",
 "t": "Ninja vs Taekwondo",
@@ -142,16 +156,10 @@ window.LATEST={
 "k": "2 vs 1",
 "u": "https://www.youtube.com/shorts/t3DWtUZhORE",
 "i": "a/n/t3DWtUZhORE.jpg"
-},
-{
-"id": "z8ZNp6iQJsQ",
-"t": "Aling Rosing vs Mika",
-"k": "Pickleball",
-"u": "https://www.youtube.com/shorts/z8ZNp6iQJsQ",
-"i": "a/n/z8ZNp6iQJsQ.jpg"
 }
 ],
 "seen": [
+"ZLgWT6itFPY",
 "f-NX4gTEfXE",
 "Vz6OstcDlpU",
 "ThLG55Ughe0",
@@ -167,15 +175,22 @@ window.LATEST={
 "YxC59jv7auU"
 ],
 "ig": {
-"id": "DhajKfmAsVr",
-"t": "Peekabo.",
-"p": "One is fast and hard to hit. The other keeps missing, learns from it, and comes back closer each time. They talk the whole way through.",
-"u": "https://www.instagram.com/p/DhajKfmAsVr/",
-"i": "a/n/ig_DhajKfmAsVr.jpg",
-"w": 720,
-"h": 1280
+"id": "DhcxWxdtRGG",
+"t": "&quot;Stay down.&quot;.",
+"p": "&quot;Not today.&quot; Getting knocked down is part of it. What counts is what you do in the next few seconds: breathe, get your feet under you, and go again. Made in",
+"u": "https://www.instagram.com/p/DhcxWxdtRGG/",
+"i": "a/n/ig_DhcxWxdtRGG.jpg",
+"w": 1080,
+"h": 608
 },
 "gf": [
+{
+"id": "Lx62Ine8dZQ",
+"t": "She Lost 11 Times. He Won It on the First Try",
+"k": "Gi-hoon and So-yeon",
+"u": "https://www.youtube.com/shorts/Lx62Ine8dZQ",
+"i": "a/n/Lx62Ine8dZQ.jpg"
+},
 {
 "id": "CIVsXARCF7U",
 "t": "She Thought He Couldn&#x27;t Hear Her Over the Hair Dryer",
@@ -238,13 +253,6 @@ window.LATEST={
 "k": "The tough guy picked the horror movie",
 "u": "https://www.youtube.com/shorts/uR8gMdfYwNA",
 "i": "a/n/uR8gMdfYwNA.jpg"
-},
-{
-"id": "wdc5lADysM4",
-"t": "Snack Negotiations",
-"k": "Who is really in charge of the cart?",
-"u": "https://www.youtube.com/shorts/wdc5lADysM4",
-"i": "a/n/wdc5lADysM4.jpg"
 }
 ],
 "tr": [
