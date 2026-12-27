@@ -88,6 +88,13 @@ window.LATEST={
 ],
 "fi": [
 {
+"id": "SIvuIZAaKpQ",
+"t": "Boxer vs Kick Fighter",
+"k": "The Last Kick Ends It",
+"u": "https://www.youtube.com/shorts/SIvuIZAaKpQ",
+"i": "a/n/SIvuIZAaKpQ.jpg"
+},
+{
 "id": "ZLgWT6itFPY",
 "t": "Aling Rosing vs Kaito",
 "k": "Quick fight",
@@ -149,16 +156,10 @@ window.LATEST={
 "k": "Pre-Season Ep 13",
 "u": "https://www.youtube.com/shorts/jEkAm-HfJHQ",
 "i": "a/n/jEkAm-HfJHQ.jpg"
-},
-{
-"id": "t3DWtUZhORE",
-"t": "Aling Rosing vs Mika &amp; Rai",
-"k": "2 vs 1",
-"u": "https://www.youtube.com/shorts/t3DWtUZhORE",
-"i": "a/n/t3DWtUZhORE.jpg"
 }
 ],
 "seen": [
+"SIvuIZAaKpQ",
 "ZLgWT6itFPY",
 "f-NX4gTEfXE",
 "Vz6OstcDlpU",
