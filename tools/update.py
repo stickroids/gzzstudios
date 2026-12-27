@@ -5,8 +5,9 @@ import html, json, os, re, struct, sys, time, urllib.request
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else '.'
 OUT, PICS = os.path.join(ROOT, 'latest.js'), os.path.join(ROOT, 'a', 'n')
-KEEP_EPISODES, KEEP_SHORTS, KEEP_FILMS = 5, 8, 3
+KEEP_EPISODES, KEEP_SHORTS, KEEP_FILMS, KEEP_LOVE, KEEP_SONGS = 10, 10, 3, 10, 7
 LONG = 180                      # seconds; anything shorter is not "long format"
+NOT_LOVE = r'kunwari lang|every summer|mali ang na.?send'   # taken off the site by EJ
 OLDEST_FILM = 'RAPkFhpNspc'     # PAIN: The Debt. Older Stickroids videos stay off the row
 EMOJI = r'[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\u200d\ufe0f]+'
 KEEP_CAPS = {'GZZ', 'MMA', 'UFC', 'NULL', 'VAI', 'APEX', 'PAIN', 'AI'}
@@ -173,6 +174,43 @@ def fights(new, old):
     new['fi'], new['seen'] = row, seen
 
 
+def gzzflix(new, old):
+    """Gi-hoon and So-yeon Shorts, newest first."""
+    row = []
+    for v, raw, _ in channel('GZZFlixStudios', 'shorts'):
+        if re.search(NOT_LOVE, raw, re.I) or len(row) >= KEEP_LOVE:
+            continue
+        parts = [re.sub(r'\s+', ' ', re.sub(EMOJI, ' ', re.sub(r'#\w+', '', p))).strip() for p in raw.split('|')]
+        parts = [p for p in parts if p and not re.fullmatch(r'gzz ?flix', p, re.I)]
+        line = re.sub(r'^POV:\s*(\w)', lambda m: m[1].upper(), parts[0])
+        if len(parts) > 1 and not re.match(r'gi-?hoon', parts[1], re.I):
+            t, k = parts[1], line                                   # 'He won't let her reach the star | Top of the Tree'
+        else:
+            q = re.match(r'["\u201c](.+?)["\u201d]\s+(.+)', line)     # '"Is That a Potato?" He Kept Her Drawing Anyway'
+            t, k = (q[1], q[2]) if q else (line, 'Gi-hoon and So-yeon')
+        row.append({'id': v, 't': esc(t), 'k': esc(k), 'u': f'https://www.youtube.com/shorts/{v}', 'i': tall(v)})
+    if not row:
+        raise ValueError('no GZZFlix Shorts')
+    new['gf'] = row
+
+
+def iceeyxxx(new, old):
+    songs, eps, names = [], [], set()
+    for v, raw, sec in channel('iceeyxxx', 'videos'):
+        m = re.match(r'ICEEYXXX\s*[-\u2013]\s*([^|(]+)', raw)
+        name = re.sub(EMOJI, '', m[1]).strip() if m else ''
+        if not name or name in names:
+            continue
+        names.add(name)
+        if re.search(r'full (ep|album)', raw, re.I):
+            eps.append({'id': v, 't': esc(name), 'k': f"Full {'album' if 'album' in raw.lower() else 'EP'}, {sec // 60} min"})
+        else:
+            songs.append({'id': v, 't': esc(name), 'k': 'Music video' if 'music video' in raw.lower() else f'{sec // 60}:{sec % 60:02d}'})
+    if not songs:
+        raise ValueError('no songs')
+    new['tr'] = songs[:KEEP_SONGS] + eps[:1]
+
+
 def instagram(new, old):
     s = fetch('https://www.instagram.com/gzzstudios/embed/').decode('utf8', 'replace')
     c = json.loads(json.loads('"' + re.search(r'"contextJSON":"((?:[^"\\]|\\.)*)"', s)[1] + '"'))
@@ -203,7 +241,7 @@ def main():
     except Exception:
         old = {}
     new = dict(old)
-    for job in (aling_rosing, stickroids, fights, instagram):
+    for job in (aling_rosing, stickroids, fights, gzzflix, iceeyxxx, instagram):
         try:
             part = dict(new)
             job(part, old)
@@ -214,7 +252,7 @@ def main():
     if new != old:
         body = json.dumps(new, ensure_ascii=False, indent=0).replace('</', '<\\/')
         open(OUT, 'w', encoding='utf8').write('window.LATEST=' + body + ';\n')
-    used = {os.path.basename(x['i']) for k in ('ar', 'st', 'fi') for x in new.get(k, [])} | {os.path.basename(new[k]['i']) for k in ('ep', 'ig') if k in new}
+    used = {os.path.basename(x['i']) for k in ('ar', 'st', 'fi', 'gf') for x in new.get(k, [])} | {os.path.basename(new[k]['i']) for k in ('ep', 'ig') if k in new}
     for f in os.listdir(PICS) if os.path.isdir(PICS) else []:
         if f not in used:
             os.remove(os.path.join(PICS, f))
