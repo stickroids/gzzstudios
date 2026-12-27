@@ -1,0 +1,31 @@
+name: Update website with new posts
+# Looks at the public YouTube and Instagram pages every hour. If something new is out, it updates latest.js and the site.
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: update-site
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Look for new posts
+        run: python3 tools/update.py
+      - name: Publish if something changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A latest.js a/n
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "New posts added automatically"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "::warning::Could not ask for a rebuild"
