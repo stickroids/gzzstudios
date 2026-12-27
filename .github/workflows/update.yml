@@ -1,8 +1,8 @@
 name: Update website with new posts
-# Looks at the public YouTube and Instagram pages every hour. If something new is out, it updates latest.js and the site.
+# Looks at the public YouTube and Instagram pages about every 20 minutes. If something new is out, it updates latest.js and the site.
 on:
   schedule:
-    - cron: "23 * * * *"
+    - cron: "7,27,47 * * * *"   # three tries an hour, because GitHub sometimes skips one
   workflow_dispatch:
 permissions:
   contents: write
