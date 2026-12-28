@@ -88,6 +88,13 @@ window.LATEST={
 ],
 "fi": [
 {
+"id": "tBoIYWYXqTI",
+"t": "Red Headband vs Blue Eyes",
+"k": "Quick fight",
+"u": "https://www.youtube.com/shorts/tBoIYWYXqTI",
+"i": "a/n/tBoIYWYXqTI.jpg"
+},
+{
 "id": "SIvuIZAaKpQ",
 "t": "Boxer vs Kick Fighter",
 "k": "The Last Kick Ends It",
@@ -131,6 +138,7 @@ window.LATEST={
 }
 ],
 "seen": [
+"tBoIYWYXqTI",
 "SIvuIZAaKpQ",
 "f-NX4gTEfXE",
 "Vz6OstcDlpU",
@@ -148,6 +156,13 @@ window.LATEST={
 "h": 608
 },
 "gf": [
+{
+"id": "U14YsRdObzg",
+"t": "He Let Their Stop Go By So She Could Sleep",
+"k": "Gi-hoon and So-yeon",
+"u": "https://www.youtube.com/shorts/U14YsRdObzg",
+"i": "a/n/U14YsRdObzg.jpg"
+},
 {
 "id": "Lx62Ine8dZQ",
 "t": "She Lost 11 Times. He Won It on the First Try",
@@ -210,13 +225,6 @@ window.LATEST={
 "k": "She keeps stealing his socks",
 "u": "https://www.youtube.com/shorts/WfnUTmFpYlI",
 "i": "a/n/WfnUTmFpYlI.jpg"
-},
-{
-"id": "uR8gMdfYwNA",
-"t": "Jump Scare",
-"k": "The tough guy picked the horror movie",
-"u": "https://www.youtube.com/shorts/uR8gMdfYwNA",
-"i": "a/n/uR8gMdfYwNA.jpg"
 }
 ],
 "tr": [
