@@ -1,13 +1,23 @@
 window.LATEST={
 "ar": [
 {
+"id": "A-Q4I_OBYgY",
+"s": 1,
+"n": 7,
+"t": "Muscles vs Tsinelas",
+"sec": 1201,
+"u": "https://www.youtube.com/watch?v=A-Q4I_OBYgY",
+"k": "New: Episode 7",
+"i": "a/n/A-Q4I_OBYgY.jpg"
+},
+{
 "id": "hwHEOYCZwbI",
 "s": 1,
 "n": 6,
 "t": "Pickleball vs Tsinelas",
 "sec": 1402,
 "u": "https://www.youtube.com/watch?v=hwHEOYCZwbI",
-"k": "New: Episode 6",
+"k": "Episode 6, 23 minutes",
 "i": "a/n/hwHEOYCZwbI.jpg"
 },
 {
@@ -88,6 +98,13 @@ window.LATEST={
 ],
 "fi": [
 {
+"id": "3KqvClhouWc",
+"t": "Ego Won&#x27;t Stop Talking",
+"k": "Discipline vs Ego",
+"u": "https://www.youtube.com/shorts/3KqvClhouWc",
+"i": "a/n/3KqvClhouWc.jpg"
+},
+{
 "id": "tBoIYWYXqTI",
 "t": "Red Headband vs Blue Eyes",
 "k": "Quick fight",
@@ -138,6 +155,7 @@ window.LATEST={
 }
 ],
 "seen": [
+"3KqvClhouWc",
 "tBoIYWYXqTI",
 "SIvuIZAaKpQ",
 "f-NX4gTEfXE",
