@@ -98,6 +98,13 @@ window.LATEST={
 ],
 "fi": [
 {
+"id": "_VPLqns5KHw",
+"t": "Liway vs Dalisay",
+"k": "Karate vs Panantukan",
+"u": "https://www.youtube.com/shorts/_VPLqns5KHw",
+"i": "a/n/_VPLqns5KHw.jpg"
+},
+{
 "id": "3KqvClhouWc",
 "t": "Ego Won&#x27;t Stop Talking",
 "k": "Discipline vs Ego",
@@ -155,6 +162,7 @@ window.LATEST={
 }
 ],
 "seen": [
+"_VPLqns5KHw",
 "3KqvClhouWc",
 "tBoIYWYXqTI",
 "SIvuIZAaKpQ",
@@ -174,6 +182,13 @@ window.LATEST={
 "h": 608
 },
 "gf": [
+{
+"id": "3ZM6e4zcAhY",
+"t": "She Painted ONE Nail Pink… Then He Wouldn&#x27;t Let Her Remove It",
+"k": "Gi-hoon and So-yeon",
+"u": "https://www.youtube.com/shorts/3ZM6e4zcAhY",
+"i": "a/n/3ZM6e4zcAhY.jpg"
+},
 {
 "id": "U14YsRdObzg",
 "t": "He Let Their Stop Go By So She Could Sleep",
@@ -236,13 +251,6 @@ window.LATEST={
 "k": "4 photos, and she only kept one",
 "u": "https://www.youtube.com/shorts/P-b8ltoLPWU",
 "i": "a/n/P-b8ltoLPWU.jpg"
-},
-{
-"id": "WfnUTmFpYlI",
-"t": "Sock Thief",
-"k": "She keeps stealing his socks",
-"u": "https://www.youtube.com/shorts/WfnUTmFpYlI",
-"i": "a/n/WfnUTmFpYlI.jpg"
 }
 ],
 "tr": [
