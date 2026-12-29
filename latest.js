@@ -98,6 +98,13 @@ window.LATEST={
 ],
 "fi": [
 {
+"id": "McxxtyHx8tA",
+"t": "Hiraya vs Liway",
+"k": "Wushu vs Karate",
+"u": "https://www.youtube.com/shorts/McxxtyHx8tA",
+"i": "a/n/McxxtyHx8tA.jpg"
+},
+{
 "id": "_VPLqns5KHw",
 "t": "Liway vs Dalisay",
 "k": "Karate vs Panantukan",
@@ -162,6 +169,7 @@ window.LATEST={
 }
 ],
 "seen": [
+"McxxtyHx8tA",
 "_VPLqns5KHw",
 "3KqvClhouWc",
 "tBoIYWYXqTI",
