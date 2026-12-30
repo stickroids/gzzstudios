@@ -103,6 +103,8 @@ def jpeg_size(b):
 
 
 def picture(name, urls):
+    if name[0] in '_.-':          # GitHub Pages does not serve files that start with _
+        name = 'v' + name
     path = os.path.join(PICS, name + '.jpg')
     if not os.path.exists(path):
         for u in urls:
