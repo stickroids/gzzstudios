@@ -1,13 +1,23 @@
 window.LATEST={
 "ar": [
 {
+"id": "d3kbC0C2yJE",
+"s": 1,
+"n": 8,
+"t": "Ninja vs Tsinelas",
+"sec": 887,
+"u": "https://www.youtube.com/watch?v=d3kbC0C2yJE",
+"k": "New: Episode 8",
+"i": "a/n/d3kbC0C2yJE.jpg"
+},
+{
 "id": "A-Q4I_OBYgY",
 "s": 1,
 "n": 7,
 "t": "Muscles vs Tsinelas",
 "sec": 1201,
 "u": "https://www.youtube.com/watch?v=A-Q4I_OBYgY",
-"k": "New: Episode 7",
+"k": "Episode 7, 20 minutes",
 "i": "a/n/A-Q4I_OBYgY.jpg"
 },
 {
@@ -98,6 +108,20 @@ window.LATEST={
 ],
 "fi": [
 {
+"id": "vwTKO53yd3I",
+"t": "Hiraya vs Diwa",
+"k": "Inagawan ng Adobo",
+"u": "https://www.youtube.com/shorts/vwTKO53yd3I",
+"i": "a/n/vwTKO53yd3I.jpg"
+},
+{
+"id": "RyVWEhYQi8Q",
+"t": "Hangin vs Anino",
+"k": "Ninja vs Kick Fighter",
+"u": "https://www.youtube.com/shorts/RyVWEhYQi8Q",
+"i": "a/n/RyVWEhYQi8Q.jpg"
+},
+{
 "id": "McxxtyHx8tA",
 "t": "Hiraya vs Liway",
 "k": "Wushu vs Karate",
@@ -152,23 +176,11 @@ window.LATEST={
 "k": "Quick fight",
 "u": "https://www.youtube.com/shorts/AqFh9cNc5c0",
 "i": "a/n/AqFh9cNc5c0.jpg"
-},
-{
-"id": "oRo547-CyJ8",
-"t": "Boxing vs Capoeira",
-"k": "Red Gloves vs Spinning Kicks",
-"u": "https://www.youtube.com/shorts/oRo547-CyJ8",
-"i": "a/n/oRo547-CyJ8.jpg"
-},
-{
-"id": "7cxLOvwWlqM",
-"t": "Bunny vs Cat",
-"k": "The Cat Only Uses Kicks",
-"u": "https://www.youtube.com/shorts/7cxLOvwWlqM",
-"i": "a/n/7cxLOvwWlqM.jpg"
 }
 ],
 "seen": [
+"vwTKO53yd3I",
+"RyVWEhYQi8Q",
 "McxxtyHx8tA",
 "_VPLqns5KHw",
 "3KqvClhouWc",
@@ -181,11 +193,11 @@ window.LATEST={
 "7cxLOvwWlqM"
 ],
 "ig": {
-"id": "DhcxWxdtRGG",
-"t": "&quot;Stay down.&quot;",
-"p": "&quot;Not today.&quot; Getting knocked down is part of it. What counts is what you do in the next few seconds: breathe, get your feet under you, and go again.",
-"u": "https://www.instagram.com/p/DhcxWxdtRGG/",
-"i": "a/n/ig_DhcxWxdtRGG.jpg",
+"id": "DhkKQFmAB0b",
+"t": "There was one bite of adobo left.",
+"p": "Hiraya ate it. Now Diwa is chasing her through all of New York. Over taxis, into the subway, across the roof of a moving train. She&#x27;s not angry. She&#x27;s hungry.",
+"u": "https://www.instagram.com/p/DhkKQFmAB0b/",
+"i": "a/n/ig_DhkKQFmAB0b.jpg",
 "w": 1080,
 "h": 608
 },
