@@ -294,14 +294,15 @@ h1,h2,h3,p{margin:0}p{text-wrap:balance}.nb{white-space:nowrap}
 <section class="pin" id="liyab"><div class="stage"><div id="lw"><video id="lv" src="a/liyab.mp4" poster="a/liyab.webp" muted loop playsinline preload="none"></video></div><h3 class="big ttl" id="lyt" data-t=".56">LIYAB</h3><div id="lyb"><p>Two warriors, two blades, and a duel that turns into love.</p><a class="btn" href="https://www.youtube.com/watch?v=5coBjKW7fjI">Watch the music video</a></div></div></section>
 <section class="room" style="--g:#000;--t:#fff"><div class="wrap"><div class="top"><h3 class="big">Play it loud.</h3><a class="btn" href="https://open.spotify.com/artist/3BEJBa8kVuwZogbfd6y8jU">Listen on Spotify</a></div><ul class="tracks" id="tr"></ul></div></section>
 
-<section class="pin" id="games"><div class="stage"><h2 class="big ttl" id="gmt" data-t=".9">The Stillness<span id="beta">Testers closed</span></h2><video id="scr" class="lay" src="a/game.mp4" poster="a/game.webp" muted loop playsinline preload="none"></video><div id="gbox"><p>Coming to Google Play.</p><p class="bt">I am not accepting any more test players. Wait for the next announcement.</p></div></div></section>
+<section class="pin" id="games"><div class="stage"><h2 class="big ttl" id="gmt" data-t=".9">The Stillness<span id="beta">Beta test is open</span></h2><video id="scr" class="lay" src="a/game.mp4" poster="a/game.webp" muted loop playsinline preload="none"></video><div id="gbox"><p>Coming to Google Play. I need Android testers.</p><p class="bt">Free to play, with no ads.</p><a class="btn" href="#betatest">Join the beta test</a></div></div></section>
 <style>
 #betatest .bw{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,84px);align-items:center}
 #betatest .im{width:100%;height:auto;clip-path:polygon(9% 0,100% 0,91% 100%,0 100%)}
 #betatest .lv{display:inline-flex;align-items:center;gap:9px;background:#E0283C;color:#fff;font-weight:750;font-size:16px;line-height:1;padding:10px 20px 11px;clip-path:polygon(9px 0,100% 0,calc(100% - 9px) 100%,0 100%)}
 #betatest .lv::before{content:"";width:9px;height:9px;border-radius:50%;background:#fff}
-#betatest .nx{margin:10px 0 28px}
+#betatest small{display:block;margin-top:16px;font-size:15px;opacity:.8}
 @media(max-width:760px),(max-aspect-ratio:17/20){#gbox{padding-bottom:86px}}
+@media(max-height:700px) and (max-aspect-ratio:17/20){#gbox{padding-bottom:62px}#gbox .bt{display:none}}
 #betatest h3{font-size:clamp(38px,4.6vw,84px);margin:18px 0 16px}
 #betatest p{font-size:clamp(17px,1.35vw,21px);max-width:32em}
 #betatest ol{list-style:none;counter-reset:n;margin:22px 0 26px;padding:0;border-top:2px solid rgba(255,255,255,.35)}
@@ -309,7 +310,7 @@ h1,h2,h3,p{margin:0}p{text-wrap:balance}.nb{white-space:nowrap}
 #betatest li::before{content:counter(n);font-style:italic;font-weight:850;font-stretch:125%;font-size:26px;line-height:1;flex:none;width:.9em}
 @media(max-width:860px){#betatest .bw{grid-template-columns:1fr}}
 </style>
-<section class="room" id="betatest" style="--g:#000;--t:#fff" aria-labelledby="bth3"><div class="wrap bw"><img class="im" src="a/beta.webp" width="1024" height="500" loading="lazy" alt="Stickroids: The Stillness, the six Stickroids with their Personas on"><div><span class="lv">Closed</span><h3 class="big" id="bth3">Tester sign&#8209;up is closed.</h3><p>I am not accepting any more test players for The Stillness.</p><p class="nx"><b>Wait for the next announcement.</b></p><a class="btn" href="https://www.instagram.com/stickroids">Follow @stickroids</a></div></div></section>
+<section class="room" id="betatest" style="--g:#000;--t:#fff" aria-labelledby="bth3"><div class="wrap bw"><img class="im" src="a/beta.webp" width="1024" height="500" loading="lazy" alt="Stickroids: The Stillness, all six Stickroids with glowing eyes"><div><span class="lv">Beta test is open</span><h3 class="big" id="bth3">I need Android testers.</h3><p>Help me test my game, Stickroids: The Stillness. It is free, with no ads.</p><ol><li>DM me on Instagram with the Gmail you use on your Android phone.</li><li>I put you on the list and send you the test link.</li><li>Keep the game installed for at least 14 days, play it, and tell me what you think.</li></ol><a class="btn" href="https://ig.me/m/stickroids">DM me on Instagram</a><small>Send your email in a private message, not in the comments.</small></div></div></section>
 
 <style>
 #tools .top{align-items:end;margin-bottom:clamp(40px,7vh,84px)}#tools .top p{max-width:25em;font-size:clamp(17px,1.4vw,22px);line-height:1.45;font-weight:500}
@@ -439,7 +440,7 @@ if(NEW.ar)rows.ar=c(NEW.ar).concat(rows.ar.filter(x=>x[0]=='ar0'));
 if(NEW.fi&&NEW.fi.length)rows.fi=c(NEW.fi);
 if(NEW.gf&&NEW.gf.length)rows.gf=c(NEW.gf);
 if(NEW.st)rows.st=c(NEW.st).concat(rows.st.filter(x=>x[0]!='st1')).slice(0,7);
-const e=NEW.ep;if(e&&e.id!='wXppTbskCQc'){const q=$('#season'),a=$('.ep',q),im=$('img',a),bt=$('.btn',q),n='Episode '+e.n;a.href=bt.href=e.u;a.setAttribute('aria-label',`Watch Stickroids Season ${e.s}, ${n} on YouTube`);im.src=e.i;im.alt='';$('.lb',q).textContent='New episode';if(e.s>1)$('h3',q).textContent=`Season ${e.s} is here.`;$('b',q).innerHTML=n+': '+e.t;$('p',q).textContent='The new episode of the Stickroids anime series is out now.';bt.textContent='Watch '+n;$('small',q).textContent=`Full episode, ${e.min}.`}
+const e=NEW.ep;if(e&&e.id!='wXppTbskCQc'){const q=$('#season'),a=$('.ep',q),im=$('img',a),bt=$('.btn',q),n='Episode '+e.n;a.href=bt.href=e.u;a.setAttribute('aria-label',`Watch Stickroids Season ${e.s}, ${n} on YouTube`);im.src=e.i;im.alt='';$('.lb',q).textContent='New episode';if(e.s>1)$('h3',q).textContent=`Season ${e.s} is here.`;$('b',q).innerHTML=n+': '+e.t;$('p',q).textContent={vdZIMly9MaI:'The morning after, nobody remembers. Kai has one video to prove what he saw, and it is disappearing. Then something tall in the rain asks him one question.'}[e.id]||'The new episode of the Stickroids anime series is out now.';bt.textContent='Watch '+n;$('small',q).textContent=`Full episode, ${e.min}.`}
 const g=NEW.ig;if(g&&g.id!='DhajKfmAsVr'){const q=$('.pk'),v=$('#pkv'),h=$('h3',q),im=new Image();im.src=g.i;im.alt='';im.width=g.w;im.height=g.h;v.replaceWith(im);h.innerHTML=g.t;h.classList.toggle('sm',h.textContent.length>20);$('p',q).innerHTML=g.p;$$('a',q).forEach(a=>a.href=g.u);$('.pv',q).setAttribute('aria-label','Watch it on Instagram');if(g.h>g.w)q.classList.add('pt')}}
 $$('[data-row]').forEach(r=>{const tall=/gf|fi/.test(r.dataset.row);r.innerHTML=rows[r.dataset.row].map(([i,t,k,u])=>`<a class="card${tall?' tall':''}" href="${u}"><div><img src="${i.includes('/')?i:`a/${i}.webp`}" alt="" loading="lazy" width="${tall?540:960}" height="${tall?960:540}"></div><b>${t}</b><small>${k}</small></a>`).join('')});
 $('#tr').innerHTML=(window.LATEST&&LATEST.tr&&LATEST.tr.length?LATEST.tr.map(x=>[x.t,x.k,x.id]):[['LIYAB','Music video','5coBjKW7fjI'],['KILIG','3:31','rH2kaEtNwX8'],['TADHANA','3:22','FwNd9D9HddE'],['HIMIG MO','4:03','f2tp1ORcts0'],['SISTEMA','3:40','Qx3AMGg04Hg'],['BINHI','Full EP, 15 min','ZxtALHaYae0']]).map(([t,k,v])=>`<li><a href="${YT+v}"><b class="big">${t}</b><span>${k}</span></a></li>`).join('');
@@ -529,15 +530,17 @@ function drawAR(p){const a=cl(p);set(court,mx*10,my*6+lerp(-10,10,a),1.04+a*.1);
  const w=tsi.offsetWidth,r=out(mp(p,.52,.86)),S=lerp(2,mob?1.05:1.15,r);/* the painted slipper drops onto the yellow */
  tsi.style.opacity=mp(p,.52,.58);set(tsi,lerp(W*.5,mob?W*.12:W*.24,r)-w/2+mx*-46*S*.5,lerp(-Hh*.75,mob?Hh*.05:-Hh*.02,r)-tsi.offsetHeight/2+my*-20,S,lerp(-220,12,r));
  if(!calm){if(p>-1.6&&!TF.a){TF.a=new Image;TF.a.src='a/tspin.webp';TF.b=new Image;TF.b.src='a/tsole.webp'}
-  if(p<-.5||p>1.15)TF.armed=true;if(TF.armed&&p>-.03&&p<.36&&TF.a.complete&&TF.b.complete&&TF.b.naturalWidth&&!mgOpen&&!document.hidden)throwIt()}}
+  if(p<-.5||p>1.15)TF.armed=true;if(TF.armed&&p>-.03&&p<.36&&TF.a.complete&&TF.b.complete&&TF.b.naturalWidth&&!mgOpen&&!document.hidden&&inAR(.1))throwIt()}}
 /* Aling Rosing throws a slipper at the visitor: 3D spin, sole flat on the glass, then it slides off. Pictures: a real 3D model, 24 frames a turn */
 const TF={armed:true,on:false},tf=$('#tf'),tx3=tf.getContext('2d'),FLY=.78,WIND=.3;
+/* only while the visitor is really at her scene, not when the page glides past it */
+function inAR(m){const e=$('#alingrosing'),h=innerHeight;return scrollY>e.offsetTop-h*m&&scrollY<e.offsetTop+e.offsetHeight-h*(1-m)}
 function throwIt(){const q=lola.getBoundingClientRect(),w=innerWidth,h=innerHeight,d=Math.min(devicePixelRatio||1,1.5);TF.armed=false;TF.on=true;TF.t=0;TF.w=w;TF.h=h;tf.width=w*d;tf.height=h*d;tx3.setTransform(d,0,0,d,0,0);tf.style.display='block';
  TF.x0=q.left+q.width*.33;TF.y0=q.top+q.height*.09;TF.cx=w*.5;TF.cy=h*.5;TF.H=Math.min(h*1.22,w*1.85);
  const L=[],n=15;for(let i=0;i<n;i++){let a=(i+rnd(i,11)*.35)/n*6.283,x=TF.cx,yy=TF.cy,l=[[x,yy]],R=Math.hypot(w,h)*(.26+(rnd(i,12)+1)*.2),k=6;for(let j=1;j<=k;j++){a+=rnd(i*7+j,13)*.2;x+=Math.cos(a)*R/k;yy+=Math.sin(a)*R/k;l.push([x,yy])}L.push(l)}
  TF.L=L;TF.D=[...Array(20)].map((_,i)=>{const a=i/20*6.283+rnd(i,3)*.2,v=TF.H*(.7+(rnd(i,4)+1)*.55);return{x:Math.cos(a)*TF.H*.2,y:Math.sin(a)*TF.H*.42,vx:Math.cos(a)*v,vy:Math.sin(a)*v-TF.H*.25,r:3+(rnd(i,5)+1)*6,c:['#8f7359','#b89c80','#2f2c32'][i%3]}})}
 window.__throw={TF,step:t=>{TF.t=t;drawThrow(0)}};
-function drawThrow(dt){if(!TF.on)return;TF.t+=dt;const c=tx3,{w,h,H,cx,cy}=TF,t=TF.t,u=(t-WIND)/FLY,a=t-WIND-FLY,st=$('#alingrosing .stage');c.clearRect(0,0,w,h);
+function drawThrow(dt){if(!TF.on)return;TF.t+=dt;if(!inAR(.45))TF.t=99;const c=tx3,{w,h,H,cx,cy}=TF,t=TF.t,u=(t-WIND)/FLY,a=t-WIND-FLY,st=$('#alingrosing .stage');c.clearRect(0,0,w,h);
  /* wind-up, then she lets go */
  const k=t<WIND?-io(t/WIND)*7:9*Math.exp(-(t-WIND)*5)*Math.cos((t-WIND)*7)-7*Math.exp(-(t-WIND)*26);lola.style.rotate=Math.abs(k)>.03?k.toFixed(2)+'deg':'';
  if(u>=0&&a<0){for(let g=3;g>=0;g--){const v=u-g*.035;if(v<0)continue;const s=1/(1+8.5*(1-v)),m=Math.pow(Math.max(0,s-.105)/.895,.62),S=H/.969*s,x=lerp(TF.x0,cx,m),yy=lerp(TF.y0,cy,m)-h*.13*Math.sin(Math.PI*v),f=Math.floor((((v-1)*2.25%1)+1)%1*24)%24;c.globalAlpha=g?.2-g*.045:1;c.drawImage(TF.a,(f%6)*440,(f/6|0)*440,440,440,x-S/2,yy-S/2,S,S)}c.globalAlpha=1}
@@ -678,7 +681,7 @@ let rw=0;addEventListener('resize',()=>{if(innerWidth!=rw||!mob){rw=innerWidth;s
 const MG={
  throw:{n:'Tsinelas Throw',s:'Tsinelas',c:'#FFC21A',k:'#1a1200',i:'a/tsinelas.webp',ps:'64px',art:'a/rosing.webp',h:'Tap the flying cockroaches before they get away. Hits in a row score more. You have 25 seconds.',l:['Watch Aling Rosing','https://www.youtube.com/playlist?list=PLTIjvtxWO-54']},
  punch:{n:'Beat Punch',s:'Punch',c:'#E0283C',k:'#fff',i:'a/p_motivation.webp',ps:'78px',py:'8%',art:'a/p_motivation.webp',h:'Tap when a shadow reaches the ring. It lands on the beat of the song, so turn your volume up.',l:['Hear the full song','https://open.spotify.com/track/5szbxOYSBChDyWEWlc3EoK']},
- dodge:{n:'Dodge',s:'Dodge',c:'#3E8BFF',k:'#fff',i:'a/p_discipline.webp',ps:'84px',py:'6%',art:'a/p_discipline.webp',h:'Discipline keeps his hands in his pockets. Tap left or right to dodge the excuses. It gets faster.',l:['Watch Episode 1','https://www.youtube.com/watch?v=wXppTbskCQc']}};
+ dodge:{n:'Dodge',s:'Dodge',c:'#3E8BFF',k:'#fff',i:'a/p_discipline.webp',ps:'84px',py:'6%',art:'a/p_discipline.webp',h:'Discipline keeps his hands in his pockets. Tap left or right to dodge the excuses. It gets faster.',l:NEW.ep?['Watch Episode '+NEW.ep.n,NEW.ep.u]:['Watch Episode 1','https://www.youtube.com/watch?v=wXppTbskCQc']}};
 const mb=$('#mgb'),mg=$('#mg'),mgv=$('#mgv'),mgp=$('#mgp'),mcv=$('#mgs canvas'),mx2=mcv.getContext('2d'),[hudA,hudB]=$$('#mgh span');
 const ss=(k,v)=>{try{if(v===undefined)return sessionStorage.getItem(k);sessionStorage.setItem(k,v)}catch(_){return null}},best=(k,v)=>{try{if(v===undefined)return +localStorage.getItem('gzz-best-'+k)||0;localStorage.setItem('gzz-best-'+k,v)}catch(_){return 0}};
 let mgKind='throw',mgHid=ss('gzz-mini')=='off',mgSeen={},mgSaid=false,G=null,mgY=0,gw=0,gh=0,mgFrom=null;
