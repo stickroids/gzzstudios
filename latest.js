@@ -133,7 +133,7 @@ window.LATEST={
 "t": "Liway vs Dalisay",
 "k": "Karate vs Panantukan",
 "u": "https://www.youtube.com/shorts/_VPLqns5KHw",
-"i": "a/n/_VPLqns5KHw.jpg"
+"i": "a/n/v_VPLqns5KHw.jpg"
 },
 {
 "id": "3KqvClhouWc",
