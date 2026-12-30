@@ -108,6 +108,13 @@ window.LATEST={
 ],
 "fi": [
 {
+"id": "yHJ5TBhyr1Q",
+"t": "Hiraya vs Dalisay",
+"k": "Wushu vs Panantukan",
+"u": "https://www.youtube.com/shorts/yHJ5TBhyr1Q",
+"i": "a/n/yHJ5TBhyr1Q.jpg"
+},
+{
 "id": "vwTKO53yd3I",
 "t": "Hiraya vs Diwa",
 "k": "Inagawan ng Adobo",
@@ -169,16 +176,10 @@ window.LATEST={
 "k": "Quick fight",
 "u": "https://www.youtube.com/shorts/Vz6OstcDlpU",
 "i": "a/n/Vz6OstcDlpU.jpg"
-},
-{
-"id": "AqFh9cNc5c0",
-"t": "Muay Thai vs Judo in the Snow",
-"k": "Quick fight",
-"u": "https://www.youtube.com/shorts/AqFh9cNc5c0",
-"i": "a/n/AqFh9cNc5c0.jpg"
 }
 ],
 "seen": [
+"yHJ5TBhyr1Q",
 "vwTKO53yd3I",
 "RyVWEhYQi8Q",
 "McxxtyHx8tA",
