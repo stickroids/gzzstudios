@@ -193,15 +193,22 @@ window.LATEST={
 "7cxLOvwWlqM"
 ],
 "ig": {
-"id": "DhkKQFmAB0b",
-"t": "There was one bite of adobo left.",
-"p": "Hiraya ate it. Now Diwa is chasing her through all of New York. Over taxis, into the subway, across the roof of a moving train. She&#x27;s not angry. She&#x27;s hungry.",
-"u": "https://www.instagram.com/p/DhkKQFmAB0b/",
-"i": "a/n/ig_DhkKQFmAB0b.jpg",
+"id": "DhkpmkCAeJP",
+"t": "She owns the kitchen. He came to burn it down.",
+"p": "Suit and tie vs kimono. One rooftop court. No mercy. Send this to the friend who takes pickleball WAY too seriously Who are you betting on? Silas or Tsubaki Directed by GZZ",
+"u": "https://www.instagram.com/p/DhkpmkCAeJP/",
+"i": "a/n/ig_DhkpmkCAeJP.jpg",
 "w": 1080,
 "h": 608
 },
 "gf": [
+{
+"id": "EfOVGMthhlA",
+"t": "Never Heard of It",
+"k": "&quot;Midnight kiss? Never heard of it&quot;",
+"u": "https://www.youtube.com/shorts/EfOVGMthhlA",
+"i": "a/n/EfOVGMthhlA.jpg"
+},
 {
 "id": "3ZM6e4zcAhY",
 "t": "She Painted ONE Nail Pink… Then He Wouldn&#x27;t Let Her Remove It",
@@ -264,13 +271,6 @@ window.LATEST={
 "k": "She cooks. He &quot;tests&quot;",
 "u": "https://www.youtube.com/shorts/cXvh6_7Uea4",
 "i": "a/n/cXvh6_7Uea4.jpg"
-},
-{
-"id": "P-b8ltoLPWU",
-"t": "The One She Kept",
-"k": "4 photos, and she only kept one",
-"u": "https://www.youtube.com/shorts/P-b8ltoLPWU",
-"i": "a/n/P-b8ltoLPWU.jpg"
 }
 ],
 "tr": [
