@@ -132,6 +132,13 @@ window.LATEST={
 ],
 "fi": [
 {
+"id": "IbdBlBJQCGk",
+"t": "Hangin vs Diwa",
+"k": "She Attacks, He Only Dodges",
+"u": "https://www.youtube.com/shorts/IbdBlBJQCGk",
+"i": "a/n/IbdBlBJQCGk.jpg"
+},
+{
 "id": "CoitsL_YFmA",
 "t": "3 Fighters. 1 Beach. No Mercy.",
 "k": "Anime Fight",
@@ -193,16 +200,10 @@ window.LATEST={
 "k": "Karate vs Panantukan",
 "u": "https://www.youtube.com/shorts/_VPLqns5KHw",
 "i": "a/n/v_VPLqns5KHw.jpg"
-},
-{
-"id": "3KqvClhouWc",
-"t": "Ego Won&#x27;t Stop Talking",
-"k": "Discipline vs Ego",
-"u": "https://www.youtube.com/shorts/3KqvClhouWc",
-"i": "a/n/3KqvClhouWc.jpg"
 }
 ],
 "seen": [
+"IbdBlBJQCGk",
 "CoitsL_YFmA",
 "iEj62QWZlDs",
 "z949ZSuevss",
@@ -231,6 +232,13 @@ window.LATEST={
 "h": 608
 },
 "gf": [
+{
+"id": "iis6b50SAxo",
+"t": "She Set a 5 AM Alarm. He Had Other Plans",
+"k": "Gi-hoon and So-yeon",
+"u": "https://www.youtube.com/shorts/iis6b50SAxo",
+"i": "a/n/iis6b50SAxo.jpg"
+},
 {
 "id": "EfOVGMthhlA",
 "t": "Never Heard of It",
@@ -293,13 +301,6 @@ window.LATEST={
 "k": "His car. Her rules.",
 "u": "https://www.youtube.com/shorts/RB36ttPya1M",
 "i": "a/n/RB36ttPya1M.jpg"
-},
-{
-"id": "cXvh6_7Uea4",
-"t": "Quality Control",
-"k": "She cooks. He &quot;tests&quot;",
-"u": "https://www.youtube.com/shorts/cXvh6_7Uea4",
-"i": "a/n/cXvh6_7Uea4.jpg"
 }
 ],
 "tr": [
