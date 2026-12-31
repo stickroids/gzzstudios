@@ -132,6 +132,20 @@ window.LATEST={
 ],
 "fi": [
 {
+"id": "CoitsL_YFmA",
+"t": "3 Fighters. 1 Beach. No Mercy.",
+"k": "Anime Fight",
+"u": "https://www.youtube.com/shorts/CoitsL_YFmA",
+"i": "a/n/CoitsL_YFmA.jpg"
+},
+{
+"id": "iEj62QWZlDs",
+"t": "Anime Pickleball Fight",
+"k": "Quick fight",
+"u": "https://www.youtube.com/shorts/iEj62QWZlDs",
+"i": "a/n/iEj62QWZlDs.jpg"
+},
+{
 "id": "z949ZSuevss",
 "t": "Mutya vs Amihan",
 "k": "Counter Fighter vs Savate",
@@ -186,23 +200,11 @@ window.LATEST={
 "k": "Discipline vs Ego",
 "u": "https://www.youtube.com/shorts/3KqvClhouWc",
 "i": "a/n/3KqvClhouWc.jpg"
-},
-{
-"id": "tBoIYWYXqTI",
-"t": "Red Headband vs Blue Eyes",
-"k": "Quick fight",
-"u": "https://www.youtube.com/shorts/tBoIYWYXqTI",
-"i": "a/n/tBoIYWYXqTI.jpg"
-},
-{
-"id": "SIvuIZAaKpQ",
-"t": "Boxer vs Kick Fighter",
-"k": "The Last Kick Ends It",
-"u": "https://www.youtube.com/shorts/SIvuIZAaKpQ",
-"i": "a/n/SIvuIZAaKpQ.jpg"
 }
 ],
 "seen": [
+"CoitsL_YFmA",
+"iEj62QWZlDs",
 "z949ZSuevss",
 "fhHlls2-XsE",
 "yHJ5TBhyr1Q",
