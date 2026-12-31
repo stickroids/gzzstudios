@@ -1,13 +1,23 @@
 window.LATEST={
 "ar": [
 {
+"id": "Hw6cy8LSBiw",
+"s": 1,
+"n": 9,
+"t": "Mafia vs Tsinelas",
+"sec": 965,
+"u": "https://www.youtube.com/watch?v=Hw6cy8LSBiw",
+"k": "New: Episode 9",
+"i": "a/n/Hw6cy8LSBiw.jpg"
+},
+{
 "id": "d3kbC0C2yJE",
 "s": 1,
 "n": 8,
 "t": "Ninja vs Tsinelas",
 "sec": 887,
 "u": "https://www.youtube.com/watch?v=d3kbC0C2yJE",
-"k": "New: Episode 8",
+"k": "Episode 8, 14 minutes",
 "i": "a/n/d3kbC0C2yJE.jpg"
 },
 {
@@ -99,6 +109,20 @@ window.LATEST={
 "i": "a/n/wXppTbskCQc.jpg"
 },
 {
+"id": "Z43R579FAGs",
+"t": "Which One Are You?",
+"k": "Film, 5 minutes",
+"u": "https://www.youtube.com/watch?v=Z43R579FAGs",
+"i": "a/n/Z43R579FAGs.jpg"
+},
+{
+"id": "-sgIV26fxrs",
+"t": "Count TO Ten",
+"k": "Film, 5 minutes",
+"u": "https://www.youtube.com/watch?v=-sgIV26fxrs",
+"i": "a/n/v-sgIV26fxrs.jpg"
+},
+{
 "id": "RAPkFhpNspc",
 "t": "PAIN: The Debt",
 "k": "Film, 8 minutes",
@@ -107,6 +131,13 @@ window.LATEST={
 }
 ],
 "fi": [
+{
+"id": "z949ZSuevss",
+"t": "Mutya vs Amihan",
+"k": "Counter Fighter vs Savate",
+"u": "https://www.youtube.com/shorts/z949ZSuevss",
+"i": "a/n/z949ZSuevss.jpg"
+},
 {
 "id": "fhHlls2-XsE",
 "t": "Calm on the outside. 100% sugar level on the inside.",
@@ -169,16 +200,10 @@ window.LATEST={
 "k": "The Last Kick Ends It",
 "u": "https://www.youtube.com/shorts/SIvuIZAaKpQ",
 "i": "a/n/SIvuIZAaKpQ.jpg"
-},
-{
-"id": "f-NX4gTEfXE",
-"t": "Ninja vs Taekwondo",
-"k": "He Never Pulls the Sword Out",
-"u": "https://www.youtube.com/shorts/f-NX4gTEfXE",
-"i": "a/n/f-NX4gTEfXE.jpg"
 }
 ],
 "seen": [
+"z949ZSuevss",
 "fhHlls2-XsE",
 "yHJ5TBhyr1Q",
 "vwTKO53yd3I",
