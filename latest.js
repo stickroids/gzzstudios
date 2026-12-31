@@ -108,6 +108,13 @@ window.LATEST={
 ],
 "fi": [
 {
+"id": "fhHlls2-XsE",
+"t": "Calm on the outside. 100% sugar level on the inside.",
+"k": "Quick fight",
+"u": "https://www.youtube.com/shorts/fhHlls2-XsE",
+"i": "a/n/fhHlls2-XsE.jpg"
+},
+{
 "id": "yHJ5TBhyr1Q",
 "t": "Hiraya vs Dalisay",
 "k": "Wushu vs Panantukan",
@@ -169,16 +176,10 @@ window.LATEST={
 "k": "He Never Pulls the Sword Out",
 "u": "https://www.youtube.com/shorts/f-NX4gTEfXE",
 "i": "a/n/f-NX4gTEfXE.jpg"
-},
-{
-"id": "Vz6OstcDlpU",
-"t": "He Fights With His Hands in His Pockets",
-"k": "Quick fight",
-"u": "https://www.youtube.com/shorts/Vz6OstcDlpU",
-"i": "a/n/Vz6OstcDlpU.jpg"
 }
 ],
 "seen": [
+"fhHlls2-XsE",
 "yHJ5TBhyr1Q",
 "vwTKO53yd3I",
 "RyVWEhYQi8Q",
