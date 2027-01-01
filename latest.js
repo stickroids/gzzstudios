@@ -233,6 +233,13 @@ window.LATEST={
 },
 "gf": [
 {
+"id": "ET2Z0Y4yoNU",
+"t": "She Quit the Gym After 2 Minutes. Then She Got Creative",
+"k": "Gi-hoon and So-yeon",
+"u": "https://www.youtube.com/shorts/ET2Z0Y4yoNU",
+"i": "a/n/ET2Z0Y4yoNU.jpg"
+},
+{
 "id": "iis6b50SAxo",
 "t": "She Set a 5 AM Alarm. He Had Other Plans",
 "k": "Gi-hoon and So-yeon",
@@ -294,13 +301,6 @@ window.LATEST={
 "k": "&quot;My feet hurt&quot; worked again",
 "u": "https://www.youtube.com/shorts/OS-QRUglmQI",
 "i": "a/n/OS-QRUglmQI.jpg"
-},
-{
-"id": "RB36ttPya1M",
-"t": "My Car, My Playlist",
-"k": "His car. Her rules.",
-"u": "https://www.youtube.com/shorts/RB36ttPya1M",
-"i": "a/n/RB36ttPya1M.jpg"
 }
 ],
 "tr": [
