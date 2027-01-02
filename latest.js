@@ -119,6 +119,13 @@ window.LATEST={
 "i": "a/n/wXppTbskCQc.jpg"
 },
 {
+"id": "adUbsrZXl8g",
+"t": "New Game",
+"k": "Film, 2 minutes",
+"u": "https://www.youtube.com/watch?v=adUbsrZXl8g",
+"i": "a/n/adUbsrZXl8g.jpg"
+},
+{
 "id": "Z43R579FAGs",
 "t": "Which One Are You?",
 "k": "Film, 5 minutes",
@@ -127,7 +134,7 @@ window.LATEST={
 },
 {
 "id": "-sgIV26fxrs",
-"t": "Count TO Ten",
+"t": "Count to Ten",
 "k": "Film, 5 minutes",
 "u": "https://www.youtube.com/watch?v=-sgIV26fxrs",
 "i": "a/n/v-sgIV26fxrs.jpg"
@@ -243,6 +250,13 @@ window.LATEST={
 },
 "gf": [
 {
+"id": "TB1Gn3M1uXQ",
+"t": "She Made Salad. He Was Hiding Something",
+"k": "Gi-hoon and So-yeon",
+"u": "https://www.youtube.com/shorts/TB1Gn3M1uXQ",
+"i": "a/n/TB1Gn3M1uXQ.jpg"
+},
+{
 "id": "ET2Z0Y4yoNU",
 "t": "She Quit the Gym After 2 Minutes. Then She Got Creative",
 "k": "Gi-hoon and So-yeon",
@@ -304,13 +318,6 @@ window.LATEST={
 "k": "He won&#x27;t let her reach the star",
 "u": "https://www.youtube.com/shorts/3EVqQzK8MYI",
 "i": "a/n/3EVqQzK8MYI.jpg"
-},
-{
-"id": "OS-QRUglmQI",
-"t": "Carry Me Home",
-"k": "&quot;My feet hurt&quot; worked again",
-"u": "https://www.youtube.com/shorts/OS-QRUglmQI",
-"i": "a/n/OS-QRUglmQI.jpg"
 }
 ],
 "tr": [
@@ -353,6 +360,27 @@ window.LATEST={
 "id": "ZxtALHaYae0",
 "t": "BINHI",
 "k": "Full EP, 15 min"
+}
+],
+"mv": [
+{
+"id": "bawxv4pegCk",
+"t": "Bumalik Ka Bukas",
+"k": "Official music video",
+"u": "https://www.youtube.com/watch?v=bawxv4pegCk",
+"i": "a/n/bawxv4pegCk.jpg"
+}
+],
+"ao": [
+{
+"id": "K2zfWsf0FDc",
+"s": 1,
+"n": 1,
+"t": "Just Me, Apparently.",
+"min": "2 minutes",
+"u": "https://www.youtube.com/watch?v=K2zfWsf0FDc",
+"k": "Episode 1, 2 minutes",
+"i": "a/n/K2zfWsf0FDc.jpg"
 }
 ]
 };
