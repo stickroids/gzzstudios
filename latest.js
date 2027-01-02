@@ -1,13 +1,23 @@
 window.LATEST={
 "ar": [
 {
+"id": "7JcefWEZuFI",
+"s": 1,
+"n": 10,
+"t": "Jeepney vs Tsinelas",
+"sec": 653,
+"u": "https://www.youtube.com/watch?v=7JcefWEZuFI",
+"k": "New: Episode 10",
+"i": "a/n/7JcefWEZuFI.jpg"
+},
+{
 "id": "Hw6cy8LSBiw",
 "s": 1,
 "n": 9,
 "t": "Mafia vs Tsinelas",
 "sec": 965,
 "u": "https://www.youtube.com/watch?v=Hw6cy8LSBiw",
-"k": "New: Episode 9",
+"k": "Episode 9, 16 minutes",
 "i": "a/n/Hw6cy8LSBiw.jpg"
 },
 {
