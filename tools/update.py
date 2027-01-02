@@ -5,7 +5,7 @@ import html, json, os, re, struct, sys, time, urllib.request
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else '.'
 OUT, PICS = os.path.join(ROOT, 'latest.js'), os.path.join(ROOT, 'a', 'n')
-KEEP_EPISODES, KEEP_SHORTS, KEEP_FILMS, KEEP_LOVE, KEEP_SONGS = 10, 10, 3, 10, 7
+KEEP_EPISODES, KEEP_SHORTS, KEEP_FILMS, KEEP_LOVE, KEEP_SONGS = 10, 10, 4, 10, 7
 LONG = 180                      # seconds; anything shorter is not "long format"
 NOT_LOVE = r'kunwari lang|every summer|mali ang na.?send'   # taken off the site by EJ
 ALING = r'aling\s*rosing|tsinelas'   # EJ: no Aling Rosing content in the GZZFights section
@@ -75,6 +75,7 @@ def channel_once(handle, tab):
 def tidy(t):
     t = re.sub(r'#\w+', '', re.sub(EMOJI, ' ', t))
     t = re.sub(r'\bVS\b\.?', 'vs', t)
+    t = re.sub(r'\bTO\b', 'to', t)
     t = re.sub(r"\b[A-Z][A-Z']{2,}\b", lambda m: m[0] if m[0] in KEEP_CAPS else m[0].capitalize(), t)
     return re.sub(r'\s+', ' ', t).strip(' |-:,')
 
@@ -154,8 +155,34 @@ def aling_rosing(new, old):
     new['ar'] = eps[:KEEP_EPISODES]
 
 
+def aling_songs(new, old):
+    """Official Aling Rosing music videos, shown in her row after the newest episode."""
+    row = []
+    for v, t, sec in channel('GZZStudios', 'videos'):
+        m = re.search(r'aling rosing\s*\|\s*([^|(]+)\(official music video\)', t, re.I)
+        if m:
+            row.append({'id': v, 't': esc(tidy(m[1])), 'k': 'Official music video', 'u': f'https://www.youtube.com/watch?v={v}', 'i': wide(v)})
+    new['mv'] = row[:2]
+
+
+def aoi(new, old):
+    """'AOI ADVENTURES | S01E01 - Just Me, Apparently.' Newest first; the site shows the first one big."""
+    eps = []
+    for v, t, sec in channel('GZZStudios', 'videos'):
+        m = re.search(r'aoi adventures.*?S0*(\d+)\s*E0*(\d+)\s*[\u2014\u2013|:-]+\s*([^|]+)', t, re.I)
+        if m:
+            eps.append({'id': v, 's': int(m[1]), 'n': int(m[2]), 't': esc(tidy(m[3])), 'min': minutes(sec), 'u': f'https://www.youtube.com/watch?v={v}'})
+    if not eps:
+        raise ValueError('no Aoi episodes')
+    eps.sort(key=lambda e: (-e['s'], -e['n']))
+    for e in eps[:KEEP_EPISODES]:
+        e['k'] = (f"Season {e['s']}, " if e['s'] > 1 else '') + f"Episode {e['n']}, {e['min']}"
+        e['i'] = wide(e['id'])
+    new['ao'] = eps[:KEEP_EPISODES]
+
+
 def stickroids(new, old):
-    vids = [x for x in channel('stickroids', 'videos') if x[2] >= LONG]
+    vids = [x for x in channel('stickroids', 'videos') if x[2] >= 120]
     eps, films = [], []
     for v, t, sec in vids:
         m = re.search(r'S(\d+)\s*(?:E|Ep\.?|Episode)\s*(\d+)\s*[:|]\s*([^|]+)', t, re.I)
@@ -261,7 +288,7 @@ def main():
     except Exception:
         old = {}
     new = dict(old)
-    for job in (aling_rosing, stickroids, fights, gzzflix, iceeyxxx, instagram):
+    for job in (aling_rosing, aling_songs, aoi, stickroids, fights, gzzflix, iceeyxxx, instagram):
         try:
             part = dict(new)
             job(part, old)
@@ -272,7 +299,7 @@ def main():
     if new != old:
         body = json.dumps(new, ensure_ascii=False, indent=0).replace('</', '<\\/')
         open(OUT, 'w', encoding='utf8').write('window.LATEST=' + body + ';\n')
-    used = {os.path.basename(x['i']) for k in ('ar', 'st', 'fi', 'gf') for x in new.get(k, [])} | {os.path.basename(new[k]['i']) for k in ('ep', 'ig') if k in new}
+    used = {os.path.basename(x['i']) for k in ('ar', 'mv', 'ao', 'st', 'fi', 'gf') for x in new.get(k, [])} | {os.path.basename(new[k]['i']) for k in ('ep', 'ig') if k in new}
     for f in os.listdir(PICS) if os.path.isdir(PICS) else []:
         if f not in used:
             os.remove(os.path.join(PICS, f))
